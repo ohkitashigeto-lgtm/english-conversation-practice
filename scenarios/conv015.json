@@ -1,0 +1,61 @@
+{
+  "id": 15,
+  "title": "美容室でのオーダー",
+  "situation": "美容室で、カットの希望（長さをどれくらい切るか、分け目をどうするか）を美容師に伝える場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Welcome! Are you here for a haircut today?",
+      "audio_text": "Welcome. Are you here for a haircut today?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, I am. I'd like to get a trim and maybe some layers."
+    },
+    {
+      "speaker": "A",
+      "text": "Sounds good. How much length do you want me to take off?",
+      "audio_text": "Sounds good. How much length do you want me to take off?"
+    },
+    {
+      "speaker": "B",
+      "text": "Just about two inches, please. I want to keep it long enough to tie back."
+    },
+    {
+      "speaker": "A",
+      "text": "I understand. Do you part your hair on the side or in the middle?",
+      "audio_text": "I understand. Do you part your hair on the side or in the middle?"
+    },
+    {
+      "speaker": "B",
+      "text": "Usually on the right side."
+    },
+    {
+      "speaker": "A",
+      "text": "Great. Let's head over to the sink and give your hair a good wash first.",
+      "audio_text": "Great. Let us head over to the sink and give your hair a good wash first."
+    },
+    {
+      "speaker": "B",
+      "text": "Lead the way."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "get a trim",
+      "meaning": "（髪の）毛先を整える、少し切る"
+    },
+    {
+      "phrase": "take off",
+      "meaning": "（髪の長さを）切り落とす"
+    },
+    {
+      "phrase": "tie back",
+      "meaning": "（髪を）後ろで結ぶ"
+    },
+    {
+      "phrase": "part one's hair",
+      "meaning": "髪を分ける（分け目を作る）"
+    }
+  ]
+}

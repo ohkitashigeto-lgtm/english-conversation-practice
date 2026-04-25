@@ -1,0 +1,60 @@
+{
+  "title": "映画館でのチケット購入",
+  "situation": "映画館のチケット窓口で、上映時間の指定と座席の希望を伝えてチケットを購入する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Welcome to the box office. How can I help you today?",
+      "audio_text": "Welcome to the box office. How can I help you today?"
+    },
+    {
+      "speaker": "B",
+      "text": "I'd like two tickets for the 7:00 PM screening of the new action movie, please."
+    },
+    {
+      "speaker": "A",
+      "text": "Certainly. Do you have a preference for seating?",
+      "audio_text": "Certainly. Do you have a preference for seating?"
+    },
+    {
+      "speaker": "B",
+      "text": "We'd prefer seats somewhere in the middle, not too close to the screen."
+    },
+    {
+      "speaker": "A",
+      "text": "I have two seats available right in the center of row J. Does that sound good?",
+      "audio_text": "I have two seats available right in the center of row J. Does that sound good?"
+    },
+    {
+      "speaker": "B",
+      "text": "That sounds perfect. I'll take them."
+    },
+    {
+      "speaker": "A",
+      "text": "Great. That comes to $30. You can tap your card on the reader whenever you're ready.",
+      "audio_text": "Great. That comes to thirty dollars. You can tap your card on the reader whenever you are ready."
+    },
+    {
+      "speaker": "B",
+      "text": "Here you go. Thanks."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "box office",
+      "meaning": "（映画館や劇場の）チケット売り場"
+    },
+    {
+      "phrase": "have a preference",
+      "meaning": "希望がある、こだわりがある"
+    },
+    {
+      "phrase": "right in the center",
+      "meaning": "ちょうど真ん中に"
+    },
+    {
+      "phrase": "comes to ~",
+      "meaning": "（合計金額が）〜になる"
+    }
+  ]
+}

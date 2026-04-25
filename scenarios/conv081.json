@@ -1,0 +1,57 @@
+{
+  "id": 81,
+  "title": "週末の部屋の掃除計画",
+  "situation": "部屋が散らかってきたことに気づき、週末に時間をとって大掃除をしようと計画する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "The living room is getting pretty messy. We really need to tidy up.",
+      "audio_text": "The living room is getting pretty messy. We really need to tidy up."
+    },
+    {
+      "speaker": "B",
+      "text": "Yeah, you're right. I've been so busy with work that I completely ignored the dust."
+    },
+    {
+      "speaker": "A",
+      "text": "Same here. Do you want to set aside some time this weekend to do a deep clean?",
+      "audio_text": "Same here. Do you want to set aside some time this weekend to do a deep clean?"
+    },
+    {
+      "speaker": "B",
+      "text": "Sunday morning works best for me. I can vacuum the carpets and clean the windows."
+    },
+    {
+      "speaker": "A",
+      "text": "Perfect. I will scrub the bathroom and mop the kitchen floor then.",
+      "audio_text": "Perfect. I will scrub the bathroom and mop the kitchen floor then."
+    },
+    {
+      "speaker": "B",
+      "text": "Sounds like a solid plan. Do we have enough surface cleaner left?"
+    },
+    {
+      "speaker": "A",
+      "text": "We are running out of it. I will pick up a new bottle on my way home tomorrow.",
+      "audio_text": "We are running out of it. I will pick up a new bottle on my way home tomorrow."
+    },
+    {
+      "speaker": "B",
+      "text": "Thanks! I'll grab some extra trash bags if I go to the store later."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "tidy up",
+      "meaning": "片付ける、整理整頓する"
+    },
+    {
+      "phrase": "set aside time",
+      "meaning": "時間を確保する、時間をとっておく"
+    },
+    {
+      "phrase": "run out of",
+      "meaning": "〜を使い果たす、〜がなくなりかけている"
+    }
+  ]
+}

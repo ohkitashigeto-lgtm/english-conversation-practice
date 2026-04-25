@@ -1,0 +1,57 @@
+{
+  "id": 62,
+  "title": "内部不正の疑いへの対処",
+  "situation": "DLP（情報漏洩対策）システムが従業員の大量データ転送を検知したため、内部脅威の可能性を調査する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "The DLP system flagged a massive data transfer from Mark's account last night.",
+      "audio_text": "The D L P system flagged a massive data transfer from Mark's account last night."
+    },
+    {
+      "speaker": "B",
+      "text": "Really? He usually does not handle that kind of sensitive data."
+    },
+    {
+      "speaker": "A",
+      "text": "Exactly. We need to investigate this potential insider threat immediately.",
+      "audio_text": "Exactly. We need to investigate this potential insider threat immediately."
+    },
+    {
+      "speaker": "B",
+      "text": "Let us not jump to conclusions yet. It could be a legitimate backup process."
+    },
+    {
+      "speaker": "A",
+      "text": "True, but we cannot ignore it. Can you check his recent activity logs?",
+      "audio_text": "True, but we cannot ignore it. Can you check his recent activity logs?"
+    },
+    {
+      "speaker": "B",
+      "text": "I am pulling them up right now. Give me a few minutes to analyze the data."
+    },
+    {
+      "speaker": "A",
+      "text": "Let me know what you find. We may need to involve HR if this looks malicious.",
+      "audio_text": "Let me know what you find. We may need to involve H R if this looks malicious."
+    },
+    {
+      "speaker": "B",
+      "text": "I will reach out as soon as I have a clear picture of the situation."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "insider threat",
+      "meaning": "内部脅威（内部関係者による意図的または偶発的なセキュリティリスク）"
+    },
+    {
+      "phrase": "jump to conclusions",
+      "meaning": "早合点する、結論を急ぐ"
+    },
+    {
+      "phrase": "clear picture",
+      "meaning": "（状況の）全体像、明確な理解"
+    }
+  ]
+}

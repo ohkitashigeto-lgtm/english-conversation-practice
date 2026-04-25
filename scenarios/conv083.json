@@ -1,0 +1,57 @@
+{
+  "id": 83,
+  "title": "傘と充電器の貸し借り",
+  "situation": "雨が降りそうなので傘を借りたいと頼み、ついでにスマホの充電器も貸してもらう場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "It looks like it is going to rain this afternoon. Do you have a spare umbrella?",
+      "audio_text": "It looks like it is going to rain this afternoon. Do you have a spare umbrella?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yeah, I have a folding umbrella in the hall closet. Feel free to use it."
+    },
+    {
+      "speaker": "A",
+      "text": "Thanks a million. I left mine at the office yesterday by mistake.",
+      "audio_text": "Thanks a million. I left mine at the office yesterday by mistake."
+    },
+    {
+      "speaker": "B",
+      "text": "No worries. Just make sure to leave it open to dry when you get back."
+    },
+    {
+      "speaker": "A",
+      "text": "I will. By the way, could I also borrow your phone charger for a bit?",
+      "audio_text": "I will. By the way, could I also borrow your phone charger for a bit?"
+    },
+    {
+      "speaker": "B",
+      "text": "Sure, it's plugged into the wall right next to the couch."
+    },
+    {
+      "speaker": "A",
+      "text": "Got it. My battery is almost completely dead and I need to make a call.",
+      "audio_text": "Got it. My battery is almost completely dead and I need to make a call."
+    },
+    {
+      "speaker": "B",
+      "text": "Go ahead. Just leave it on the coffee table when you're done."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "spare umbrella",
+      "meaning": "予備の傘、余分な傘"
+    },
+    {
+      "phrase": "feel free to",
+      "meaning": "遠慮なく〜する、自由に〜してよい"
+    },
+    {
+      "phrase": "by mistake",
+      "meaning": "間違えて、うっかりして"
+    }
+  ]
+}

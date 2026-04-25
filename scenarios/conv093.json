@@ -1,0 +1,57 @@
+{
+  "id": 93,
+  "title": "部屋に出た虫の退治",
+  "situation": "リビングの壁に大きな虫がいるのを発見し、ルームメイトに退治してくれるよう頼む場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Oh my gosh, please come here! There is a huge bug on the wall.",
+      "audio_text": "Oh my gosh, please come here! There is a huge bug on the wall."
+    },
+    {
+      "speaker": "B",
+      "text": "Where is it? Stop freaking out, it's probably just a spider."
+    },
+    {
+      "speaker": "A",
+      "text": "It is right above the bookshelf. Can you please get rid of it for me?",
+      "audio_text": "It is right above the bookshelf. Can you please get rid of it for me?"
+    },
+    {
+      "speaker": "B",
+      "text": "Give me a second. I'll go grab a tissue or a cup to catch it."
+    },
+    {
+      "speaker": "A",
+      "text": "Hurry up before it crawls behind the books. I absolutely hate bugs.",
+      "audio_text": "Hurry up before it crawls behind the books. I absolutely hate bugs."
+    },
+    {
+      "speaker": "B",
+      "text": "I got it. See? It was completely harmless."
+    },
+    {
+      "speaker": "A",
+      "text": "Thank you so much. You totally saved my life just now.",
+      "audio_text": "Thank you so much. You totally saved my life just now."
+    },
+    {
+      "speaker": "B",
+      "text": "You're being so dramatic. I'll throw it outside the window."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "freak out",
+      "meaning": "パニックになる、ひどく怖がる"
+    },
+    {
+      "phrase": "get rid of",
+      "meaning": "〜を駆除する、取り除く"
+    },
+    {
+      "phrase": "save my life",
+      "meaning": "命を救う（大げさに感謝を伝える時の定番フレーズ）"
+    }
+  ]
+}

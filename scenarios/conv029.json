@@ -1,0 +1,61 @@
+{
+  "id": 29,
+  "title": "週末の話題から仕事への切り替え",
+  "situation": "月曜日の朝、同僚と週末の出来事を軽く話したあと、今週のタスクについて話し始める場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Good morning! Did you have a good weekend?",
+      "audio_text": "Good morning! Did you have a good weekend?"
+    },
+    {
+      "speaker": "B",
+      "text": "Morning! Yes, I just relaxed at home. How about you?"
+    },
+    {
+      "speaker": "A",
+      "text": "I went hiking. Anyway, we have a lot on our plate this week.",
+      "audio_text": "I went hiking. Anyway, we have a lot on our plate this week."
+    },
+    {
+      "speaker": "B",
+      "text": "Yeah, we have to finish the quarterly report by Wednesday."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's tackle the financial section first. I'll pull the data.",
+      "audio_text": "Let us tackle the financial section first. I will pull the data."
+    },
+    {
+      "speaker": "B",
+      "text": "Good idea. I'll start drafting the executive summary."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's plan to review each other's work tomorrow afternoon.",
+      "audio_text": "Let us plan to review each other's work tomorrow afternoon."
+    },
+    {
+      "speaker": "B",
+      "text": "Sounds like a solid plan. Let's get to work."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "have a lot on one's plate",
+      "meaning": "やるべきことがたくさんある、抱えている仕事が多い"
+    },
+    {
+      "phrase": "quarterly report",
+      "meaning": "四半期報告書"
+    },
+    {
+      "phrase": "tackle",
+      "meaning": "（仕事や問題に）取り組む"
+    },
+    {
+      "phrase": "executive summary",
+      "meaning": "（報告書などの）要約、概要"
+    }
+  ]
+}

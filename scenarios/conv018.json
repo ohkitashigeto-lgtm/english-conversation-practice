@@ -1,0 +1,61 @@
+{
+  "id": 18,
+  "title": "不動産屋での物件探し",
+  "situation": "不動産屋の窓口で、希望する家賃や条件（光熱費込みかどうか）を伝えてアパートを探してもらう場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Hello. Are you looking to rent or buy a property?",
+      "audio_text": "Hello. Are you looking to rent or buy a property?"
+    },
+    {
+      "speaker": "B",
+      "text": "I'm looking to rent a one-bedroom apartment near the train station."
+    },
+    {
+      "speaker": "A",
+      "text": "Okay. What is your monthly budget for the rent?",
+      "audio_text": "Okay. What is your monthly budget for the rent?"
+    },
+    {
+      "speaker": "B",
+      "text": "I'd like to keep it under fifteen hundred dollars a month."
+    },
+    {
+      "speaker": "A",
+      "text": "I see. Does that need to include utilities, or is that strictly for the rent?",
+      "audio_text": "I see. Does that need to include utilities, or is that strictly for the rent?"
+    },
+    {
+      "speaker": "B",
+      "text": "I would prefer if water and heating were included in that price."
+    },
+    {
+      "speaker": "A",
+      "text": "Let me check our listings. I have a couple of places that meet your criteria.",
+      "audio_text": "Let me check our listings. I have a couple of places that meet your criteria."
+    },
+    {
+      "speaker": "B",
+      "text": "That sounds promising. Can we go take a look at them today?"
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "monthly budget",
+      "meaning": "月々の予算"
+    },
+    {
+      "phrase": "include utilities",
+      "meaning": "光熱費（水道・電気・ガスなど）を含む"
+    },
+    {
+      "phrase": "check our listings",
+      "meaning": "（不動産の）登録物件リストを確認する"
+    },
+    {
+      "phrase": "meet your criteria",
+      "meaning": "あなたの条件（基準）を満たす"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "title": "カメラ屋での機材探し",
+  "situation": "家電量販店やカメラ専門店で、店員に探している機材の条件を伝えて案内してもらう場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Good afternoon. Are you looking for anything in particular today?",
+      "audio_text": "Good afternoon. Are you looking for anything in particular today?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, I'm trying to find a lens mount adapter for my mirrorless camera."
+    },
+    {
+      "speaker": "A",
+      "text": "We have a few options over here. Are you looking to adapt old vintage lenses or something specific?",
+      "audio_text": "We have a few options over here. Are you looking to adapt old vintage lenses or something specific?"
+    },
+    {
+      "speaker": "B",
+      "text": "I need one that supports autofocus for my new portrait lens."
+    },
+    {
+      "speaker": "A",
+      "text": "In that case, I highly recommend this electronic adapter. It's a bit pricey, but it gets the job done.",
+      "audio_text": "In that case, I highly recommend this electronic adapter. It is a bit pricey, but it gets the job done."
+    },
+    {
+      "speaker": "B",
+      "text": "Sounds exactly like what I need. Do you also carry portable flash diffusers?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, they are right down this aisle on the left. Let me show you.",
+      "audio_text": "Yes, they are right down this aisle on the left. Let me show you."
+    },
+    {
+      "speaker": "B",
+      "text": "I appreciate the help. Lead the way."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "in particular",
+      "meaning": "特に（特定のものを探しているか尋ねる際の定番の表現）"
+    },
+    {
+      "phrase": "highly recommend",
+      "meaning": "強くお勧めする"
+    },
+    {
+      "phrase": "get the job done",
+      "meaning": "役目を果たす、十分に使える"
+    },
+    {
+      "phrase": "carry ~",
+      "meaning": "（お店が商品を）扱っている、置いている"
+    },
+    {
+      "phrase": "down this aisle",
+      "meaning": "この通路の先に"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": 40,
+  "title": "体調不良によるシフトの代行依頼",
+  "situation": "朝、体調不良を感じた同僚が、午後のシフト（業務）を代わってもらえないか頼む場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Good morning. I'm feeling a bit under the weather today.",
+      "audio_text": "Good morning. I am feeling a bit under the weather today."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh no, I'm sorry to hear that. Are you going to take the day off?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, I think I need to rest. Could you cover my shift this afternoon?",
+      "audio_text": "Yes, I think I need to rest. Could you cover my shift this afternoon?"
+    },
+    {
+      "speaker": "B",
+      "text": "Of course, I can handle it. Don't worry about the presentation."
+    },
+    {
+      "speaker": "A",
+      "text": "Thank you so much. I will email you the slides just in case.",
+      "audio_text": "Thank you so much. I will email you the slides just in case."
+    },
+    {
+      "speaker": "B",
+      "text": "Got it. Make sure you get plenty of rest."
+    },
+    {
+      "speaker": "A",
+      "text": "I will. I hope to be back on my feet by tomorrow.",
+      "audio_text": "I will. I hope to be back on my feet by tomorrow."
+    },
+    {
+      "speaker": "B",
+      "text": "Take care and feel better soon!"
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "under the weather",
+      "meaning": "体調が優れない、具合が悪い"
+    },
+    {
+      "phrase": "take the day off",
+      "meaning": "（1日）休みを取る"
+    },
+    {
+      "phrase": "cover my shift",
+      "meaning": "私のシフト（仕事）を代わる"
+    },
+    {
+      "phrase": "back on my feet",
+      "meaning": "（病気や困難から）回復する、立ち直る"
+    }
+  ]
+}

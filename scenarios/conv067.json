@@ -1,0 +1,61 @@
+{
+  "id": 67,
+  "title": "サードパーティベンダーの評価",
+  "situation": "新しく契約予定のクラウドベンダーについて、セキュリティ要件やコンプライアンスが基準を満たしているか議論する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Have you reviewed the security posture of our new cloud vendor?",
+      "audio_text": "Have you reviewed the security posture of our new cloud vendor?"
+    },
+    {
+      "speaker": "B",
+      "text": "I am halfway through their compliance documentation right now."
+    },
+    {
+      "speaker": "A",
+      "text": "Pay close attention to their data retention policies. We cannot take any chances.",
+      "audio_text": "Pay close attention to their data retention policies. We cannot take any chances."
+    },
+    {
+      "speaker": "B",
+      "text": "I noticed a few red flags regarding their incident notification timeframe."
+    },
+    {
+      "speaker": "A",
+      "text": "That is a deal-breaker. They need to notify us within twenty-four hours of a breach.",
+      "audio_text": "That is a deal breaker. They need to notify us within twenty four hours of a breach."
+    },
+    {
+      "speaker": "B",
+      "text": "I will schedule a call with their technical team to clarify these points."
+    },
+    {
+      "speaker": "A",
+      "text": "Keep me in the loop. We might need to renegotiate the service level agreement.",
+      "audio_text": "Keep me in the loop. We might need to renegotiate the service level agreement."
+    },
+    {
+      "speaker": "B",
+      "text": "Understood. I will send you a summary of the meeting once it is done."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "security posture",
+      "meaning": "セキュリティ態勢"
+    },
+    {
+      "phrase": "take chances",
+      "meaning": "イチかバチかやってみる、リスクを冒す（否定形で「万全を期す」）"
+    },
+    {
+      "phrase": "deal-breaker",
+      "meaning": "交渉決裂の要因、妥協できない条件"
+    },
+    {
+      "phrase": "keep someone in the loop",
+      "meaning": "（人）に常に最新情報を知らせる、蚊帳の外に置かない"
+    }
+  ]
+}

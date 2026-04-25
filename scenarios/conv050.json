@@ -1,0 +1,61 @@
+{
+  "id": 50,
+  "title": "フィッシングメールの脅威対応",
+  "situation": "社内で報告されたフィッシング詐欺メールについて、被害の確認と初動対応を相談する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Did you see the alert about the phishing email targeting the finance department?",
+      "audio_text": "Did you see the alert about the phishing email targeting the finance department?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, I just saw it. Did anyone actually fall for it and click the malicious link?"
+    },
+    {
+      "speaker": "A",
+      "text": "Unfortunately, one person did. We need to isolate their machine immediately to contain the threat.",
+      "audio_text": "Unfortunately, one person did. We need to isolate their machine immediately to contain the threat."
+    },
+    {
+      "speaker": "B",
+      "text": "I will lock their account and revoke their access rights right now."
+    },
+    {
+      "speaker": "A",
+      "text": "Great. Make sure you also run a full malware scan on the network.",
+      "audio_text": "Great. Make sure you also run a full malware scan on the network."
+    },
+    {
+      "speaker": "B",
+      "text": "I am already on it. I will check the firewall logs as well."
+    },
+    {
+      "speaker": "A",
+      "text": "Keep me updated. We absolutely cannot afford a data breach.",
+      "audio_text": "Keep me updated. We absolutely cannot afford a data breach."
+    },
+    {
+      "speaker": "B",
+      "text": "Understood. I will send you a status report as soon as the scan finishes."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "fall for it",
+      "meaning": "（詐欺や罠に）引っかかる、騙される"
+    },
+    {
+      "phrase": "contain the threat",
+      "meaning": "脅威を封じ込める、被害の拡大を防ぐ"
+    },
+    {
+      "phrase": "revoke access rights",
+      "meaning": "アクセス権を取り消す、無効にする"
+    },
+    {
+      "phrase": "data breach",
+      "meaning": "データ漏洩、情報流出"
+    }
+  ]
+}

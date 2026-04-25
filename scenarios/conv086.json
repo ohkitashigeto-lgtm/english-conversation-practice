@@ -1,0 +1,57 @@
+{
+  "id": 86,
+  "title": "ゴミ出しと段ボールの片付け",
+  "situation": "ゴミ箱がいっぱいになっていることに気づき、明日のゴミ出しや溜まった段ボールの片付けについて相談する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Hey, the trash can is completely full. Is it garbage day tomorrow?",
+      "audio_text": "Hey, the trash can is completely full. Is it garbage day tomorrow?"
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, right. Tomorrow is for burnable garbage. I'll take it out in the morning."
+    },
+    {
+      "speaker": "A",
+      "text": "Could you also break down these cardboard boxes? They are taking up too much space.",
+      "audio_text": "Could you also break down these cardboard boxes? They are taking up too much space."
+    },
+    {
+      "speaker": "B",
+      "text": "Sure thing. I'll tie them up with some string tonight."
+    },
+    {
+      "speaker": "A",
+      "text": "Thanks! Let's make sure we don't forget the recycling on Thursday.",
+      "audio_text": "Thanks! Let us make sure we do not forget the recycling on Thursday."
+    },
+    {
+      "speaker": "B",
+      "text": "Good call. I'll put a sticky note on the fridge so it doesn't slip my mind."
+    },
+    {
+      "speaker": "A",
+      "text": "That is a great idea. I will buy some more trash bags on my way home tomorrow.",
+      "audio_text": "That is a great idea. I will buy some more trash bags on my way home tomorrow."
+    },
+    {
+      "speaker": "B",
+      "text": "Perfect. We're almost out of the large ones."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "break down",
+      "meaning": "（段ボールなどを）解体する、折りたたむ"
+    },
+    {
+      "phrase": "take up space",
+      "meaning": "スペースをとる、場所をふさぐ"
+    },
+    {
+      "phrase": "slip one's mind",
+      "meaning": "うっかり忘れる"
+    }
+  ]
+}

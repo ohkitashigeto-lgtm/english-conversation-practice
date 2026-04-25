@@ -1,0 +1,57 @@
+{
+  "id": 43,
+  "title": "新入社員の歓迎",
+  "situation": "チームに新しく入った同僚に挨拶し、職場の環境に慣れるよう声をかける場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Hi there. You must be the new software engineer joining our team.",
+      "audio_text": "Hi there. You must be the new software engineer joining our team."
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, I am. My name is Alex. It is nice to meet you."
+    },
+    {
+      "speaker": "A",
+      "text": "Welcome aboard, Alex. Let me show you to your desk.",
+      "audio_text": "Welcome aboard, Alex. Let me show you to your desk."
+    },
+    {
+      "speaker": "B",
+      "text": "Thank you. Everyone has been so welcoming so far."
+    },
+    {
+      "speaker": "A",
+      "text": "If you have any questions, feel free to ask anyone here.",
+      "audio_text": "If you have any questions, feel free to ask anyone here."
+    },
+    {
+      "speaker": "B",
+      "text": "I appreciate that. I'm still trying to learn the ropes."
+    },
+    {
+      "speaker": "A",
+      "text": "It takes time to get used to the new system. We will support you.",
+      "audio_text": "It takes time to get used to the new system. We will support you."
+    },
+    {
+      "speaker": "B",
+      "text": "I'm looking forward to working with all of you."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "welcome aboard",
+      "meaning": "（チームや会社へ）ようこそ、入社おめでとう"
+    },
+    {
+      "phrase": "feel free to",
+      "meaning": "遠慮なく〜する、自由に〜する"
+    },
+    {
+      "phrase": "learn the ropes",
+      "meaning": "仕事のコツを学ぶ、やり方を覚える"
+    }
+  ]
+}

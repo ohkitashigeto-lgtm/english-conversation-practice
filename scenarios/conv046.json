@@ -1,0 +1,61 @@
+{
+  "id": 46,
+  "title": "出張からの帰任報告",
+  "situation": "出張から戻った同僚に、現地の様子やクライアントの反応について尋ねる場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Welcome back! How was your business trip to Chicago?",
+      "audio_text": "Welcome back! How was your business trip to Chicago?"
+    },
+    {
+      "speaker": "B",
+      "text": "It was exhausting, but the meetings went very smoothly."
+    },
+    {
+      "speaker": "A",
+      "text": "That is great news. Did you manage to seal the deal with the new supplier?",
+      "audio_text": "That is great news. Did you manage to seal the deal with the new supplier?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, they finally agreed to our terms and signed the contract."
+    },
+    {
+      "speaker": "A",
+      "text": "Congratulations! You must be thrilled. We should celebrate this week.",
+      "audio_text": "Congratulations! You must be thrilled. We should celebrate this week."
+    },
+    {
+      "speaker": "B",
+      "text": "I'd love to, but I have to catch up on a mountain of emails first."
+    },
+    {
+      "speaker": "A",
+      "text": "Let me know if you need any help sorting through them.",
+      "audio_text": "Let me know if you need any help sorting through them."
+    },
+    {
+      "speaker": "B",
+      "text": "Thanks, I appreciate it. I'll let you know if I get overwhelmed."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "go smoothly",
+      "meaning": "（物事が）スムーズに進む、順調に運ぶ"
+    },
+    {
+      "phrase": "seal the deal",
+      "meaning": "契約を結ぶ、取引を成立させる"
+    },
+    {
+      "phrase": "catch up on",
+      "meaning": "（遅れていた仕事や情報に）追いつく、遅れを取り戻す"
+    },
+    {
+      "phrase": "sort through",
+      "meaning": "〜を整理する、目を通して分類する"
+    }
+  ]
+}

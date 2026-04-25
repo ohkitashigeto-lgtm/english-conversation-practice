@@ -1,0 +1,61 @@
+{
+  "id": 91,
+  "title": "面接用の服の貸し借り",
+  "situation": "明日の面接に着ていく服が決まらず、ルームメイトにネクタイを貸してもらえないか頼む場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Hey, do you mind if I borrow your blue silk tie for my job interview tomorrow?",
+      "audio_text": "Hey, do you mind if I borrow your blue silk tie for my job interview tomorrow?"
+    },
+    {
+      "speaker": "B",
+      "text": "Not at all. It's hanging in my closet. Which shirt are you going to wear?"
+    },
+    {
+      "speaker": "A",
+      "text": "I am planning to wear the plain white one. I really want to look sharp.",
+      "audio_text": "I am planning to wear the plain white one. I really want to look sharp."
+    },
+    {
+      "speaker": "B",
+      "text": "That combination should look great. Do you need a jacket too?"
+    },
+    {
+      "speaker": "A",
+      "text": "No, I have a navy suit that matches perfectly with the tie.",
+      "audio_text": "No, I have a navy suit that matches perfectly with the tie."
+    },
+    {
+      "speaker": "B",
+      "text": "You're all set then. What time is your interview scheduled for?"
+    },
+    {
+      "speaker": "A",
+      "text": "It is at ten in the morning. I should probably get a good night's sleep tonight.",
+      "audio_text": "It is at ten in the morning. I should probably get a good night's sleep tonight."
+    },
+    {
+      "speaker": "B",
+      "text": "Good luck! I'm sure you'll do a fantastic job."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "job interview",
+      "meaning": "就職面接"
+    },
+    {
+      "phrase": "look sharp",
+      "meaning": "（服装などが）きちんとしている、洗練されて見える"
+    },
+    {
+      "phrase": "matches perfectly with",
+      "meaning": "〜と完璧に合う、調和する"
+    },
+    {
+      "phrase": "a good night's sleep",
+      "meaning": "ぐっすり眠ること"
+    }
+  ]
+}

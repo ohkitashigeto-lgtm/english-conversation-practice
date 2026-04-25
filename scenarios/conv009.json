@@ -1,0 +1,61 @@
+{
+  "id": 9,
+  "title": "レストランの電話予約",
+  "situation": "レストランに電話をかけ、週末のディナーの時間帯の空き状況を確認して予約を取る場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Thank you for calling Bella Roma. This is Sarah speaking. How may I assist you?",
+      "audio_text": "Thank you for calling Bella Roma. This is Sarah speaking. How may I assist you?"
+    },
+    {
+      "speaker": "B",
+      "text": "Hello, I'd like to book a table for two for this coming Friday evening."
+    },
+    {
+      "speaker": "A",
+      "text": "I'd be happy to check our availability. What time were you hoping to come in?",
+      "audio_text": "I would be happy to check our availability. What time were you hoping to come in?"
+    },
+    {
+      "speaker": "B",
+      "text": "Ideally around 7:00 or 7:30, if possible."
+    },
+    {
+      "speaker": "A",
+      "text": "Let me see. I'm afraid we are fully booked at 7:00, but I can offer you a table at 8:00.",
+      "audio_text": "Let me see. I am afraid we are fully booked at seven o'clock, but I can offer you a table at eight o'clock."
+    },
+    {
+      "speaker": "B",
+      "text": "8:00 works fine for us. We'll take that."
+    },
+    {
+      "speaker": "A",
+      "text": "Wonderful. May I have a name for the reservation, and a contact number just in case?",
+      "audio_text": "Wonderful. May I have a name for the reservation, and a contact number just in case?"
+    },
+    {
+      "speaker": "B",
+      "text": "Sure, the name is Emily Chen, and my number is 555-0123."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "book a table",
+      "meaning": "（レストランなどの）席を予約する"
+    },
+    {
+      "phrase": "check our availability",
+      "meaning": "空き状況を確認する"
+    },
+    {
+      "phrase": "fully booked",
+      "meaning": "満席である、予約でいっぱいである"
+    },
+    {
+      "phrase": "contact number just in case",
+      "meaning": "念のための連絡先番号"
+    }
+  ]
+}

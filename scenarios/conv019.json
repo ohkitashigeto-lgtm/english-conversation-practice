@@ -1,0 +1,61 @@
+{
+  "id": 19,
+  "title": "ピザのデリバリー注文",
+  "situation": "電話でピザ屋にデリバリーの注文をし、住所やトッピング、支払い方法を伝える場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Luigi's Pizza, will this be for pickup or delivery?",
+      "audio_text": "Luigi's Pizza, will this be for pickup or delivery?"
+    },
+    {
+      "speaker": "B",
+      "text": "Delivery, please. My address is 123 Maple Street."
+    },
+    {
+      "speaker": "A",
+      "text": "Got it. What can I get for you tonight?",
+      "audio_text": "Got it. What can I get for you tonight?"
+    },
+    {
+      "speaker": "B",
+      "text": "I'd like a large pepperoni pizza with extra cheese, and an order of garlic knots."
+    },
+    {
+      "speaker": "A",
+      "text": "Perfect. That will be $25. Will you be paying with cash or card?",
+      "audio_text": "Perfect. That will be twenty five dollars. Will you be paying with cash or card?"
+    },
+    {
+      "speaker": "B",
+      "text": "I'll pay by credit card. I can read the number to you now."
+    },
+    {
+      "speaker": "A",
+      "text": "Please go ahead. Your food should arrive in about 45 minutes.",
+      "audio_text": "Please go ahead. Your food should arrive in about forty five minutes."
+    },
+    {
+      "speaker": "B",
+      "text": "Sounds great. I'll keep an eye out for the driver."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "pickup or delivery",
+      "meaning": "持ち帰りか、配達か"
+    },
+    {
+      "phrase": "an order of",
+      "meaning": "1人前の〜、1皿の〜"
+    },
+    {
+      "phrase": "pay with cash or card",
+      "meaning": "現金またはカードで支払う"
+    },
+    {
+      "phrase": "keep an eye out for",
+      "meaning": "〜が来ないか注意して見る、目を配る"
+    }
+  ]
+}

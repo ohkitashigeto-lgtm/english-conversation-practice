@@ -1,0 +1,57 @@
+{
+  "id": 87,
+  "title": "週末の小旅行",
+  "situation": "週末に山へ出かけるルームメイトの旅行計画について聞き、道中の安全を気遣う場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Are you still planning to go to the mountains this weekend?",
+      "audio_text": "Are you still planning to go to the mountains this weekend?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, I am. I just booked a cabin near the lake."
+    },
+    {
+      "speaker": "A",
+      "text": "That sounds amazing. Are you going to drive there or take the train?",
+      "audio_text": "That sounds amazing. Are you going to drive there or take the train?"
+    },
+    {
+      "speaker": "B",
+      "text": "I'm planning to rent a car so I can bring my camping gear."
+    },
+    {
+      "speaker": "A",
+      "text": "Make sure you check the weather forecast before you hit the road.",
+      "audio_text": "Make sure you check the weather forecast before you hit the road."
+    },
+    {
+      "speaker": "B",
+      "text": "I did. It is supposed to be sunny and warm all weekend."
+    },
+    {
+      "speaker": "A",
+      "text": "You lucked out! Have a safe trip and take lots of pictures.",
+      "audio_text": "You lucked out! Have a safe trip and take lots of pictures."
+    },
+    {
+      "speaker": "B",
+      "text": "Thanks! I'll bring you back some local souvenirs."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "weather forecast",
+      "meaning": "天気予報"
+    },
+    {
+      "phrase": "hit the road",
+      "meaning": "出発する、旅に出る"
+    },
+    {
+      "phrase": "luck out",
+      "meaning": "運が良い、ついている"
+    }
+  ]
+}

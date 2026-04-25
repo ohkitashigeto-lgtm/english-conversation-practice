@@ -1,0 +1,61 @@
+{
+  "id": 89,
+  "title": "リビングの模様替え",
+  "situation": "日差しがテレビに反射して見えづらいため、リビングの家具の配置を変えようと持ちかける場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I was thinking about rearranging the furniture in the living room today.",
+      "audio_text": "I was thinking about rearranging the furniture in the living room today."
+    },
+    {
+      "speaker": "B",
+      "text": "Really? I kind of like the way it is set up right now."
+    },
+    {
+      "speaker": "A",
+      "text": "I just feel like the TV gets too much glare from the window in the afternoon.",
+      "audio_text": "I just feel like the T V gets too much glare from the window in the afternoon."
+    },
+    {
+      "speaker": "B",
+      "text": "That's true. Where were you thinking of moving it?"
+    },
+    {
+      "speaker": "A",
+      "text": "Let's try moving the sofa to the opposite wall and putting the TV in the corner.",
+      "audio_text": "Let us try moving the sofa to the opposite wall and putting the T V in the corner."
+    },
+    {
+      "speaker": "B",
+      "text": "I'm down to give it a try. Let's clear off the coffee table first."
+    },
+    {
+      "speaker": "A",
+      "text": "Grab the other end of the sofa and lift it on three. One, two, three!",
+      "audio_text": "Grab the other end of the sofa and lift it on three. One, two, three!"
+    },
+    {
+      "speaker": "B",
+      "text": "Wow, it already feels much more spacious in here."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "rearrange the furniture",
+      "meaning": "家具の配置を変える、模様替えをする"
+    },
+    {
+      "phrase": "get glare",
+      "meaning": "（太陽光などが）反射してまぶしい"
+    },
+    {
+      "phrase": "give it a try",
+      "meaning": "試しにやってみる"
+    },
+    {
+      "phrase": "clear off",
+      "meaning": "（テーブルの上などを）片付ける、きれいにする"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": 57,
+  "title": "新種ランサムウェアの脅威情報",
+  "situation": "新種のランサムウェアに関する脅威レポートを読み、自社ネットワークへの影響を懸念して対応を急ぐ場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Have you read the latest threat intelligence report on that new ransomware strain?",
+      "audio_text": "Have you read the latest threat intelligence report on that new ransomware strain?"
+    },
+    {
+      "speaker": "B",
+      "text": "Not yet. Is it targeting our industry specifically?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, it is primarily going after financial institutions. It exploits an old vulnerability.",
+      "audio_text": "Yes, it is primarily going after financial institutions. It exploits an old vulnerability."
+    },
+    {
+      "speaker": "B",
+      "text": "We should probably run a scan across our entire network to check for unpatched systems."
+    },
+    {
+      "speaker": "A",
+      "text": "I am already running a vulnerability scan. It should finish in about twenty minutes.",
+      "audio_text": "I am already running a vulnerability scan. It should finish in about twenty minutes."
+    },
+    {
+      "speaker": "B",
+      "text": "Great. If you find any vulnerable endpoints, I can help deploy the patches."
+    },
+    {
+      "speaker": "A",
+      "text": "I appreciate it. We need to stay ahead of the curve on this one.",
+      "audio_text": "I appreciate it. We need to stay ahead of the curve on this one."
+    },
+    {
+      "speaker": "B",
+      "text": "Absolutely. I will keep my schedule open for the rest of the morning."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "threat intelligence",
+      "meaning": "スレットインテリジェンス、脅威に関する分析情報"
+    },
+    {
+      "phrase": "go after",
+      "meaning": "〜を狙う、〜を標的にする"
+    },
+    {
+      "phrase": "stay ahead of the curve",
+      "meaning": "先手を打つ、時代の先を行く"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": 55,
+  "title": "不審なログインアラートの対応",
+  "situation": "監視システムで未知のIPアドレスからの不審なログイン試行を検知し、同僚と初動対応を相談する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Did you catch the alert regarding the suspicious login attempts from an unknown IP address?",
+      "audio_text": "Did you catch the alert regarding the suspicious login attempts from an unknown I P address?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yeah, I saw it. It looks like someone is trying to brute-force the admin portal."
+    },
+    {
+      "speaker": "A",
+      "text": "Exactly. I am going to block that IP range right now to be on the safe side.",
+      "audio_text": "Exactly. I am going to block that I P range right now to be on the safe side."
+    },
+    {
+      "speaker": "B",
+      "text": "Good call. We should also force a password reset for that specific user account."
+    },
+    {
+      "speaker": "A",
+      "text": "I will take care of the password reset. Could you keep an eye on the firewall logs for the next hour?",
+      "audio_text": "I will take care of the password reset. Could you keep an eye on the firewall logs for the next hour?"
+    },
+    {
+      "speaker": "B",
+      "text": "Will do. I will let you know if I see any other red flags."
+    },
+    {
+      "speaker": "A",
+      "text": "Thanks. Let us touch base before the end of our shift to review the incident.",
+      "audio_text": "Thanks. Let us touch base before the end of our shift to review the incident."
+    },
+    {
+      "speaker": "B",
+      "text": "Sounds like a plan. I will have a brief report ready by then."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "to be on the safe side",
+      "meaning": "念のため、大事をとって"
+    },
+    {
+      "phrase": "keep an eye on",
+      "meaning": "〜から目を離さない、監視する"
+    },
+    {
+      "phrase": "red flags",
+      "meaning": "危険信号、異常の兆候"
+    },
+    {
+      "phrase": "touch base",
+      "meaning": "連絡を取り合う、状況を確認し合う"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": 69,
+  "title": "古い暗号化プロトコルの廃止",
+  "situation": "脆弱性のある古い暗号化プロトコルを廃止し、新しい規格へ移行するための大掛かりな計画について話し合う場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "It is time for us to phase out the old encryption algorithms across all our servers.",
+      "audio_text": "It is time for us to phase out the old encryption algorithms across all our servers."
+    },
+    {
+      "speaker": "B",
+      "text": "You mean migrating everything to the latest T L S protocol?"
+    },
+    {
+      "speaker": "A",
+      "text": "Exactly. The old protocols are vulnerable to downgrade attacks.",
+      "audio_text": "Exactly. The old protocols are vulnerable to downgrade attacks."
+    },
+    {
+      "speaker": "B",
+      "text": "That is going to be a massive undertaking for the infrastructure team."
+    },
+    {
+      "speaker": "A",
+      "text": "I know, but we have to bite the bullet and get it done this quarter.",
+      "audio_text": "I know, but we have to bite the bullet and get it done this quarter."
+    },
+    {
+      "speaker": "B",
+      "text": "I will start mapping out all the legacy systems that need to be upgraded."
+    },
+    {
+      "speaker": "A",
+      "text": "Good. Let's make sure we don't break any critical dependencies during the migration.",
+      "audio_text": "Good. Let us make sure we do not break any critical dependencies during the migration."
+    },
+    {
+      "speaker": "B",
+      "text": "I will coordinate with the developers to set up a proper staging environment."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "phase out",
+      "meaning": "段階的に廃止する"
+    },
+    {
+      "phrase": "downgrade attack",
+      "meaning": "ダウングレード攻撃（意図的に古い脆弱なプロトコルへ落とさせて攻撃する手法）"
+    },
+    {
+      "phrase": "massive undertaking",
+      "meaning": "大規模な事業、大仕事"
+    },
+    {
+      "phrase": "bite the bullet",
+      "meaning": "（困難な状況に）歯を食いしばって立ち向かう、思い切って実行する"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": 27,
+  "title": "新製品発表の打ち合わせ",
+  "situation": "来週に控えた新製品のローンチに向けて、進捗と今後のタスクを確認する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "How is the preparation for the product launch coming along?",
+      "audio_text": "How is the preparation for the product launch coming along?"
+    },
+    {
+      "speaker": "B",
+      "text": "We are on track. The marketing team finalized the campaign."
+    },
+    {
+      "speaker": "A",
+      "text": "That's a relief. Have we received the green light from the legal department yet?",
+      "audio_text": "That is a relief. Have we received the green light from the legal department yet?"
+    },
+    {
+      "speaker": "B",
+      "text": "Not yet. They said they will get back to us by tomorrow morning."
+    },
+    {
+      "speaker": "A",
+      "text": "Please keep me in the loop. We can't afford any delays at this stage.",
+      "audio_text": "Please keep me in the loop. We cannot afford any delays at this stage."
+    },
+    {
+      "speaker": "B",
+      "text": "Absolutely. I'll CC you on all the related emails."
+    },
+    {
+      "speaker": "A",
+      "text": "Perfect. Let's keep up the good work and cross the finish line.",
+      "audio_text": "Perfect. Let us keep up the good work and cross the finish line."
+    },
+    {
+      "speaker": "B",
+      "text": "Will do. I'll keep pushing forward."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "on track",
+      "meaning": "順調に進んで、予定通りで"
+    },
+    {
+      "phrase": "receive the green light",
+      "meaning": "ゴーサインをもらう、許可を得る"
+    },
+    {
+      "phrase": "keep me in the loop",
+      "meaning": "（常に）最新情報を知らせる、蚊帳の外に置かない"
+    },
+    {
+      "phrase": "keep up the good work",
+      "meaning": "その調子で頑張る"
+    }
+  ]
+}

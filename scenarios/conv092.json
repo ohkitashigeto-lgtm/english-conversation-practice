@@ -1,0 +1,61 @@
+{
+  "id": 92,
+  "title": "夜間の生活音のルール決め",
+  "situation": "お互いの生活リズムが変わってきたため、夜間に静かにする時間帯（クワイエット・アワー）を新たに設けようと提案する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Since our work schedules have changed, I think we should establish some quiet hours.",
+      "audio_text": "Since our work schedules have changed, I think we should establish some quiet hours."
+    },
+    {
+      "speaker": "B",
+      "text": "That makes sense. I have been waking up a lot earlier lately."
+    },
+    {
+      "speaker": "A",
+      "text": "Exactly. How about we try to keep things quiet after eleven at night?",
+      "audio_text": "Exactly. How about we try to keep things quiet after eleven at night?"
+    },
+    {
+      "speaker": "B",
+      "text": "Eleven works for me. Does that mean no washing machine or loud music after that time?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yeah, let's make a compromise and just use headphones if we watch movies late.",
+      "audio_text": "Yeah, let us make a compromise and just use headphones if we watch movies late."
+    },
+    {
+      "speaker": "B",
+      "text": "I can easily do that. It's important that we both get enough rest."
+    },
+    {
+      "speaker": "A",
+      "text": "I am glad we are on the same page. Let's try to stick to this new rule starting tonight.",
+      "audio_text": "I am glad we are on the same page. Let us try to stick to this new rule starting tonight."
+    },
+    {
+      "speaker": "B",
+      "text": "Sounds like a fair deal. I'll make sure to finish my chores before eleven."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "quiet hours",
+      "meaning": "（騒音を出さないようにする）静かな時間帯"
+    },
+    {
+      "phrase": "make a compromise",
+      "meaning": "妥協する、歩み寄る"
+    },
+    {
+      "phrase": "on the same page",
+      "meaning": "共通の認識を持っている、意見が一致している"
+    },
+    {
+      "phrase": "stick to",
+      "meaning": "（ルールや計画を）守る、固守する"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": 61,
+  "title": "コンプライアンス監査の準備",
+  "situation": "翌週に控えたISO 27001のセキュリティコンプライアンス監査に向け、文書の最新化と準備状況を確認する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Are we fully ready for the ISO compliance audit next week?",
+      "audio_text": "Are we fully ready for the I S O compliance audit next week?"
+    },
+    {
+      "speaker": "B",
+      "text": "We are getting there. I am still updating the access control policies."
+    },
+    {
+      "speaker": "A",
+      "text": "Please make sure all the documentation is completely up to date.",
+      "audio_text": "Please make sure all the documentation is completely up to date."
+    },
+    {
+      "speaker": "B",
+      "text": "I am reviewing the final drafts now. Everything looks solid."
+    },
+    {
+      "speaker": "A",
+      "text": "Good. If we fall short in any area, we will fail the certification.",
+      "audio_text": "Good. If we fall short in any area, we will fail the certification."
+    },
+    {
+      "speaker": "B",
+      "text": "Do not worry. We have a clear action plan for any potential issues they might find."
+    },
+    {
+      "speaker": "A",
+      "text": "Excellent. Let us run a quick mock audit on Friday just to be safe.",
+      "audio_text": "Excellent. Let us run a quick mock audit on Friday just to be safe."
+    },
+    {
+      "speaker": "B",
+      "text": "That is a great idea. I will schedule a time for the core team."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "compliance audit",
+      "meaning": "コンプライアンス監査（法令や社内規定の遵守状況の調査）"
+    },
+    {
+      "phrase": "up to date",
+      "meaning": "最新の、最新状態に更新されている"
+    },
+    {
+      "phrase": "fall short",
+      "meaning": "（基準などに）達しない、不足する"
+    },
+    {
+      "phrase": "action plan",
+      "meaning": "行動計画、対策プラン"
+    }
+  ]
+}

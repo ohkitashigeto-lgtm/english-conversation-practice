@@ -1,0 +1,57 @@
+{
+  "id": 82,
+  "title": "夕食のデリバリー相談",
+  "situation": "夕食を作る気力がない夜に、何をデリバリー注文するかをルームメイトと相談する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I am starving. Do you feel like cooking tonight or should we just order in?",
+      "audio_text": "I am starving. Do you feel like cooking tonight or should we just order in?"
+    },
+    {
+      "speaker": "B",
+      "text": "I don't have the energy to cook. Let's definitely order something."
+    },
+    {
+      "speaker": "A",
+      "text": "Great minds think alike. Are you in the mood for pizza or Chinese food?",
+      "audio_text": "Great minds think alike. Are you in the mood for pizza or Chinese food?"
+    },
+    {
+      "speaker": "B",
+      "text": "I'm kind of craving some spicy noodles right now."
+    },
+    {
+      "speaker": "A",
+      "text": "Chinese it is. I will call that new place down the street and place an order.",
+      "audio_text": "Chinese it is. I will call that new place down the street and place an order."
+    },
+    {
+      "speaker": "B",
+      "text": "Awesome. Can you also ask them to add some extra hot sauce on the side?"
+    },
+    {
+      "speaker": "A",
+      "text": "Will do. It should take about 45 minutes for them to deliver it.",
+      "audio_text": "Will do. It should take about forty five minutes for them to deliver it."
+    },
+    {
+      "speaker": "B",
+      "text": "Perfect timing. I'll set the table while we wait for the food to arrive."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "order in",
+      "meaning": "（出前やデリバリーを）頼む、注文して家で食べる"
+    },
+    {
+      "phrase": "in the mood for",
+      "meaning": "〜の気分である、〜が食べたい気分である"
+    },
+    {
+      "phrase": "place an order",
+      "meaning": "注文を出す、発注する"
+    }
+  ]
+}

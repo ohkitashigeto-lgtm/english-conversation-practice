@@ -1,0 +1,61 @@
+{
+  "id": 52,
+  "title": "ペネトレーションテストの結果レビュー",
+  "situation": "外部業者に依頼した侵入テスト（ペネトレーションテスト）のレポートを読み、システムの抜け穴について議論する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I just finished reviewing the penetration testing report from our external vendor.",
+      "audio_text": "I just finished reviewing the penetration testing report from our external vendor."
+    },
+    {
+      "speaker": "B",
+      "text": "How did we do? Did they manage to breach our external defenses?"
+    },
+    {
+      "speaker": "A",
+      "text": "They found a minor loophole in the legacy web application and managed to gain access.",
+      "audio_text": "They found a minor loophole in the legacy web application and managed to gain access."
+    },
+    {
+      "speaker": "B",
+      "text": "That is concerning. We need to patch that vulnerability as soon as possible."
+    },
+    {
+      "speaker": "A",
+      "text": "I agree. I have already assigned a ticket to the development team to fix the code.",
+      "audio_text": "I agree. I have already assigned a ticket to the development team to fix the code."
+    },
+    {
+      "speaker": "B",
+      "text": "Let us schedule a follow-up meeting with them tomorrow to track the progress."
+    },
+    {
+      "speaker": "A",
+      "text": "Good idea. We have to ensure our systems are completely bulletproof.",
+      "audio_text": "Good idea. We have to ensure our systems are completely bulletproof."
+    },
+    {
+      "speaker": "B",
+      "text": "I will set up the meeting invite and send it over to the lead developers."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "penetration testing",
+      "meaning": "ペネトレーションテスト、侵入テスト"
+    },
+    {
+      "phrase": "gain access",
+      "meaning": "アクセス権を得る、侵入に成功する"
+    },
+    {
+      "phrase": "patch a vulnerability",
+      "meaning": "脆弱性を修正する、パッチを当てる"
+    },
+    {
+      "phrase": "track the progress",
+      "meaning": "進捗を追跡する、確認する"
+    }
+  ]
+}

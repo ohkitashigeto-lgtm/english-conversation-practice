@@ -1,0 +1,61 @@
+{
+  "id": 79,
+  "title": "デリバリーの注文",
+  "situation": "疲れていて自炊したくない夜に、フードデリバリーで何を頼むか相談する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I am way too tired to cook tonight. Are you down for ordering some takeout?",
+      "audio_text": "I am way too tired to cook tonight. Are you down for ordering some takeout?"
+    },
+    {
+      "speaker": "B",
+      "text": "I'm definitely in. What kind of food are you craving?"
+    },
+    {
+      "speaker": "A",
+      "text": "I have a sudden craving for spicy Thai food. How does that sound?",
+      "audio_text": "I have a sudden craving for spicy Thai food. How does that sound?"
+    },
+    {
+      "speaker": "B",
+      "text": "Thai sounds fantastic. Let's get pad thai and some spring rolls to share."
+    },
+    {
+      "speaker": "A",
+      "text": "Great minds think alike. Should we use that food delivery app we downloaded?",
+      "audio_text": "Great minds think alike. Should we use that food delivery app we downloaded?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yeah, let's use that. I think we still have a discount code we can apply."
+    },
+    {
+      "speaker": "A",
+      "text": "Awesome. I will put the order together on my phone.",
+      "audio_text": "Awesome. I will put the order together on my phone."
+    },
+    {
+      "speaker": "B",
+      "text": "Thanks! Just let me know the total so I can pay you back."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "down for",
+      "meaning": "（提案などに対して）賛成である、乗り気である"
+    },
+    {
+      "phrase": "have a sudden craving for",
+      "meaning": "急に〜が無性に食べたくなる"
+    },
+    {
+      "phrase": "Great minds think alike.",
+      "meaning": "偉大な知性は同じように考える（意見が一致した時の定番フレーズ、気が合うね）"
+    },
+    {
+      "phrase": "pay you back",
+      "meaning": "お金を返す、立て替えてもらった分を支払う"
+    }
+  ]
+}

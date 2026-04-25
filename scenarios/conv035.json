@@ -1,0 +1,57 @@
+{
+  "id": 35,
+  "title": "キャンペーンのブレインストーミング",
+  "situation": "次の四半期に向けたマーケティングキャンペーンの新しいアイデア出しについて、同僚と相談する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "We need to come up with some fresh ideas for the Q3 campaign.",
+      "audio_text": "We need to come up with some fresh ideas for the quarter three campaign."
+    },
+    {
+      "speaker": "B",
+      "text": "I agree. Our current strategy is getting a bit stale."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's brainstorm some concepts this afternoon. Can you book a meeting room?",
+      "audio_text": "Let us brainstorm some concepts this afternoon. Can you book a meeting room?"
+    },
+    {
+      "speaker": "B",
+      "text": "Sure, I'll block out an hour on our calendars."
+    },
+    {
+      "speaker": "A",
+      "text": "Thanks. Please bring your notes from the previous quarter so we can compare.",
+      "audio_text": "Thanks. Please bring your notes from the previous quarter so we can compare."
+    },
+    {
+      "speaker": "B",
+      "text": "Will do. I'll also pull up the latest market research data."
+    },
+    {
+      "speaker": "A",
+      "text": "Perfect. We really need to think outside the box this time around.",
+      "audio_text": "Perfect. We really need to think outside the box this time around."
+    },
+    {
+      "speaker": "B",
+      "text": "I'm ready for the challenge. Let's make it happen."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "come up with",
+      "meaning": "（アイデアや解決策などを）思いつく、提案する"
+    },
+    {
+      "phrase": "block out an hour",
+      "meaning": "（予定を）1時間押さえる、確保する"
+    },
+    {
+      "phrase": "think outside the box",
+      "meaning": "枠にとらわれない考え方をする、固定観念を捨てる"
+    }
+  ]
+}

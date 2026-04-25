@@ -1,0 +1,57 @@
+{
+  "id": 42,
+  "title": "提出前のミス発覚",
+  "situation": "月次レポートの数字に間違いがあることに気づき、提出前に修正する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I just realized I made a mistake in the monthly report.",
+      "audio_text": "I just realized I made a mistake in the monthly report."
+    },
+    {
+      "speaker": "B",
+      "text": "Really? Which section are you talking about?"
+    },
+    {
+      "speaker": "A",
+      "text": "I entered the wrong figures for the second quarter revenue.",
+      "audio_text": "I entered the wrong figures for the second quarter revenue."
+    },
+    {
+      "speaker": "B",
+      "text": "Don't panic. Has the report been sent to the manager yet?"
+    },
+    {
+      "speaker": "A",
+      "text": "Not yet. I caught the error just in the nick of time.",
+      "audio_text": "Not yet. I caught the error just in the nick of time."
+    },
+    {
+      "speaker": "B",
+      "text": "That is a relief. We can just correct the numbers now."
+    },
+    {
+      "speaker": "A",
+      "text": "I will double-check everything before I submit the final version.",
+      "audio_text": "I will double check everything before I submit the final version."
+    },
+    {
+      "speaker": "B",
+      "text": "Good idea. Let me know if you want me to review it too."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "make a mistake",
+      "meaning": "ミスをする、間違える"
+    },
+    {
+      "phrase": "in the nick of time",
+      "meaning": "間一髪で、ギリギリのところで"
+    },
+    {
+      "phrase": "double-check",
+      "meaning": "二重チェックする、再確認する"
+    }
+  ]
+}

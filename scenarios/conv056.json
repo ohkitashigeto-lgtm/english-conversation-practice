@@ -1,0 +1,57 @@
+{
+  "id": 56,
+  "title": "クライアント向け報告の準備",
+  "situation": "顧客（医療機関）へのセキュリティブリーフィングに向けて、資料の最終確認を行う場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Are we all set for the security briefing with the healthcare client this afternoon?",
+      "audio_text": "Are we all set for the security briefing with the healthcare client this afternoon?"
+    },
+    {
+      "speaker": "B",
+      "text": "Almost. I am just putting the finishing touches on the risk assessment report."
+    },
+    {
+      "speaker": "A",
+      "text": "Perfect. Make sure you emphasize the importance of multi-factor authentication.",
+      "audio_text": "Perfect. Make sure you emphasize the importance of multi factor authentication."
+    },
+    {
+      "speaker": "B",
+      "text": "I definitely will. It is the best way to mitigate unauthorized access."
+    },
+    {
+      "speaker": "A",
+      "text": "They also wanted an update on the recent compliance audit. Do you have those numbers handy?",
+      "audio_text": "They also wanted an update on the recent compliance audit. Do you have those numbers handy?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, I pulled the data this morning. We passed with flying colors."
+    },
+    {
+      "speaker": "A",
+      "text": "That is a huge relief. Let us head to the conference room in ten minutes to set up.",
+      "audio_text": "That is a huge relief. Let us head to the conference room in ten minutes to set up."
+    },
+    {
+      "speaker": "B",
+      "text": "Alright, I will grab my laptop and meet you there."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "put the finishing touches on",
+      "meaning": "〜の最後の仕上げをする"
+    },
+    {
+      "phrase": "mitigate unauthorized access",
+      "meaning": "不正アクセスのリスクを軽減する"
+    },
+    {
+      "phrase": "pass with flying colors",
+      "meaning": "見事に合格する、余裕でクリアする"
+    }
+  ]
+}

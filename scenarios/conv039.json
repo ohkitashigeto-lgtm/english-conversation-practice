@@ -1,0 +1,61 @@
+{
+  "id": 39,
+  "title": "組織改編と昇進の噂",
+  "situation": "同僚の昇進や、その日の午後に発表されるチームの組織改編について噂話をする場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Did you hear the news? Sarah just got promoted to senior director.",
+      "audio_text": "Did you hear the news? Sarah just got promoted to senior director."
+    },
+    {
+      "speaker": "B",
+      "text": "Wow, good for her! She has been working incredibly hard lately."
+    },
+    {
+      "speaker": "A",
+      "text": "I know. Also, they are going to announce the overall team restructuring this afternoon.",
+      "audio_text": "I know. Also, they are going to announce the overall team restructuring this afternoon."
+    },
+    {
+      "speaker": "B",
+      "text": "Really? Do you think our day-to-day roles will be affected by the changes?"
+    },
+    {
+      "speaker": "A",
+      "text": "To be completely honest, I'm not entirely sure. We just have to wait and see.",
+      "audio_text": "To be completely honest, I am not entirely sure. We just have to wait and see."
+    },
+    {
+      "speaker": "B",
+      "text": "I just hope they give us more resources if our workload ends up increasing."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's keep our fingers crossed. The official all-hands meeting starts at three o'clock.",
+      "audio_text": "Let us keep our fingers crossed. The official all hands meeting starts at three o'clock."
+    },
+    {
+      "speaker": "B",
+      "text": "We had better wrap up our current tasks before then."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "get promoted to",
+      "meaning": "〜に昇進する"
+    },
+    {
+      "phrase": "wait and see",
+      "meaning": "様子を見る、成り行きを見守る"
+    },
+    {
+      "phrase": "keep our fingers crossed",
+      "meaning": "（良い結果になるように）幸運を祈る"
+    },
+    {
+      "phrase": "wrap up",
+      "meaning": "（仕事や会議などを）終わらせる、締めくくる"
+    }
+  ]
+}

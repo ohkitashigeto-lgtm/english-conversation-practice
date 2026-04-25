@@ -1,0 +1,61 @@
+{
+  "id": 72,
+  "title": "新しいソファの購入相談",
+  "situation": "リビングのソファが古くなってきたため、新しく買い替えることについて話し合う場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I was looking online, and I think we should get a new couch for the living room.",
+      "audio_text": "I was looking online, and I think we should get a new couch for the living room."
+    },
+    {
+      "speaker": "B",
+      "text": "The current one is getting pretty worn out. What kind of couch are you thinking of?"
+    },
+    {
+      "speaker": "A",
+      "text": "Something a bit bigger, maybe an L-shaped one so we can both stretch out.",
+      "audio_text": "Something a bit bigger, maybe an L shaped one so we can both stretch out."
+    },
+    {
+      "speaker": "B",
+      "text": "I'm open to that, as long as it doesn't take up too much space."
+    },
+    {
+      "speaker": "A",
+      "text": "I measured the living room earlier, and it should fit perfectly against the far wall.",
+      "audio_text": "I measured the living room earlier, and it should fit perfectly against the far wall."
+    },
+    {
+      "speaker": "B",
+      "text": "Have you found any good deals, or should we go check out a furniture store?"
+    },
+    {
+      "speaker": "A",
+      "text": "There is a huge sale at the mall this weekend. We should drop by and take a look.",
+      "audio_text": "There is a huge sale at the mall this weekend. We should drop by and take a look."
+    },
+    {
+      "speaker": "B",
+      "text": "Let's do it. We can grab lunch while we're out there."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "worn out",
+      "meaning": "ボロボロになった、使い古された"
+    },
+    {
+      "phrase": "stretch out",
+      "meaning": "手足を伸ばす、ゆったりと横になる"
+    },
+    {
+      "phrase": "take up space",
+      "meaning": "スペースをとる、場所をふさぐ"
+    },
+    {
+      "phrase": "drop by",
+      "meaning": "ふらっと立ち寄る、ついでに寄る"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": 77,
+  "title": "洗濯機の使用と柔軟剤の貸し借り",
+  "situation": "洗濯機を使いたいタイミングが被った際、順番と柔軟剤の貸し借りについて話す場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Are you using the washing machine right now? I need to do a load of laundry.",
+      "audio_text": "Are you using the washing machine right now? I need to do a load of laundry."
+    },
+    {
+      "speaker": "B",
+      "text": "Yeah, my clothes are in there, but the cycle is almost done."
+    },
+    {
+      "speaker": "A",
+      "text": "Perfect. Just let me know when you take them out.",
+      "audio_text": "Perfect. Just let me know when you take them out."
+    },
+    {
+      "speaker": "B",
+      "text": "Will do. Do you happen to have any fabric softener I could borrow?"
+    },
+    {
+      "speaker": "A",
+      "text": "Sure, it is the blue bottle on the top shelf. Help yourself.",
+      "audio_text": "Sure, it is the blue bottle on the top shelf. Help yourself."
+    },
+    {
+      "speaker": "B",
+      "text": "Thanks a million. I keep forgetting to buy my own."
+    },
+    {
+      "speaker": "A",
+      "text": "It happens to the best of us. Just add it to our shared shopping list.",
+      "audio_text": "It happens to the best of us. Just add it to our shared shopping list."
+    },
+    {
+      "speaker": "B",
+      "text": "Good idea. I'll write it down before it slips my mind."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "do a load of laundry",
+      "meaning": "洗濯を1回分（1山）回す、洗濯をする"
+    },
+    {
+      "phrase": "help yourself",
+      "meaning": "ご自由にどうぞ、遠慮なく使ってね"
+    },
+    {
+      "phrase": "happens to the best of us",
+      "meaning": "誰にでもあることだよ、気にするな"
+    },
+    {
+      "phrase": "slips my mind",
+      "meaning": "うっかり忘れる"
+    }
+  ]
+}

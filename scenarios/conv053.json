@@ -1,0 +1,61 @@
+{
+  "id": 53,
+  "title": "異常なネットワークトラフィックの検知",
+  "situation": "監視ダッシュボードで不審なトラフィックの急増を検知し、DDoS攻撃の可能性を疑って対策を打つ場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Hey, are you seeing this unusual spike in network traffic from overseas servers?",
+      "audio_text": "Hey, are you seeing this unusual spike in network traffic from overseas servers?"
+    },
+    {
+      "speaker": "B",
+      "text": "Let me pull up the dashboard. Wow, that definitely raises a red flag."
+    },
+    {
+      "speaker": "A",
+      "text": "I think we might be dealing with a distributed denial of service attack.",
+      "audio_text": "I think we might be dealing with a distributed denial of service attack."
+    },
+    {
+      "speaker": "B",
+      "text": "Should we reroute the traffic to our mitigation servers to absorb the impact?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, let us do that immediately. Please monitor the bandwidth closely.",
+      "audio_text": "Yes, let us do that immediately. Please monitor the bandwidth closely."
+    },
+    {
+      "speaker": "B",
+      "text": "I am on it. The traffic seems to be stabilizing a little bit now."
+    },
+    {
+      "speaker": "A",
+      "text": "Keep a close eye on it. We cannot let the main website go offline.",
+      "audio_text": "Keep a close eye on it. We cannot let the main website go offline."
+    },
+    {
+      "speaker": "B",
+      "text": "I will stay here and keep monitoring the situation until it is fully resolved."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "spike in network traffic",
+      "meaning": "ネットワークトラフィック（通信量）の急増"
+    },
+    {
+      "phrase": "raise a red flag",
+      "meaning": "危険信号を示す、警告を発する"
+    },
+    {
+      "phrase": "reroute the traffic",
+      "meaning": "トラフィックの経路を変更する、迂回させる"
+    },
+    {
+      "phrase": "keep a close eye on",
+      "meaning": "〜を注意深く監視する、見守る"
+    }
+  ]
+}

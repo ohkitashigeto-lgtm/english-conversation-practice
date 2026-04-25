@@ -1,0 +1,61 @@
+{
+  "id": 24,
+  "title": "日用品の買い出しお願い",
+  "situation": "牛乳が切れていることに気づき、買い出しに行くついでに他の物も買ってきてほしいと頼む場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I was just making coffee and realized we are completely out of milk.",
+      "audio_text": "I was just making coffee and realized we are completely out of milk."
+    },
+    {
+      "speaker": "B",
+      "text": "My bad, I finished the last drop this morning and forgot to tell you."
+    },
+    {
+      "speaker": "A",
+      "text": "It's okay. I need to go to the supermarket anyway to pick up some laundry detergent.",
+      "audio_text": "It is okay. I need to go to the supermarket anyway to pick up some laundry detergent."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, could you do me a huge favor and buy some eggs too?"
+    },
+    {
+      "speaker": "A",
+      "text": "Sure thing. I'll make a grocery list so I don't forget anything. Do we need bread?",
+      "audio_text": "Sure thing. I will make a grocery list so I do not forget anything. Do we need bread?"
+    },
+    {
+      "speaker": "B",
+      "text": "We have half a loaf left, but you might as well grab another one."
+    },
+    {
+      "speaker": "A",
+      "text": "Alright, I'll head out in about ten minutes. Let me know if you think of anything else.",
+      "audio_text": "Alright, I will head out in about ten minutes. Let me know if you think of anything else."
+    },
+    {
+      "speaker": "B",
+      "text": "Will do. Thanks for running the errand for us!"
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "completely out of",
+      "meaning": "〜を完全に切らしている"
+    },
+    {
+      "phrase": "do me a huge favor",
+      "meaning": "（大きめの）お願いを聞いてくれる、頼みを聞いてくれる"
+    },
+    {
+      "phrase": "might as well",
+      "meaning": "（どうせなら）〜した方がいい、〜するのも悪くない"
+    },
+    {
+      "phrase": "run an errand",
+      "meaning": "お使いに行く、用足しに出かける"
+    }
+  ]
+}

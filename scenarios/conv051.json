@@ -1,0 +1,61 @@
+{
+  "id": 51,
+  "title": "ゼロデイ脆弱性のパッチ適用",
+  "situation": "新たに発見された深刻な脆弱性に対処するため、緊急のセキュリティパッチ適用について計画する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "We need to roll out the new security patch for the main servers tonight.",
+      "audio_text": "We need to roll out the new security patch for the main servers tonight."
+    },
+    {
+      "speaker": "B",
+      "text": "Is this for the new zero-day vulnerability that was announced yesterday?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, it is highly critical. Hackers are actively exploiting it in the wild.",
+      "audio_text": "Yes, it is highly critical. Hackers are actively exploiting it in the wild."
+    },
+    {
+      "speaker": "B",
+      "text": "Should we schedule a brief downtime at midnight to apply the updates?"
+    },
+    {
+      "speaker": "A",
+      "text": "That sounds like a solid plan. Please notify the internal teams beforehand.",
+      "audio_text": "That sounds like a solid plan. Please notify the internal teams beforehand."
+    },
+    {
+      "speaker": "B",
+      "text": "Will do. I will draft an email to let everyone know about the maintenance window."
+    },
+    {
+      "speaker": "A",
+      "text": "Make sure to back up all the databases before you start the process.",
+      "audio_text": "Make sure to back up all the databases before you start the process."
+    },
+    {
+      "speaker": "B",
+      "text": "Definitely. I always follow the standard protocol for these major updates."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "roll out",
+      "meaning": "（新しいシステムやパッチを）展開する、公開する"
+    },
+    {
+      "phrase": "zero-day vulnerability",
+      "meaning": "ゼロデイ脆弱性（修正パッチが提供される前に発見された脆弱性）"
+    },
+    {
+      "phrase": "in the wild",
+      "meaning": "（ウイルスなどが）実際のインターネット環境に野放しになっている、出回っている"
+    },
+    {
+      "phrase": "maintenance window",
+      "meaning": "メンテナンス枠、保守作業のための停止時間"
+    }
+  ]
+}

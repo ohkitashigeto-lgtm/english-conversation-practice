@@ -1,0 +1,61 @@
+{
+  "id": 84,
+  "title": "上の階の騒音への対応",
+  "situation": "上の階の住人が毎週末夜遅くまで騒音を出していることについて、ルームメイトと苦情を言いに行くか相談する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Did you hear that loud music from the apartment upstairs last night?",
+      "audio_text": "Did you hear that loud music from the apartment upstairs last night?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, it kept me awake until almost two in the morning."
+    },
+    {
+      "speaker": "A",
+      "text": "Me too. It is getting out of hand. They play it every single weekend.",
+      "audio_text": "Me too. It is getting out of hand. They play it every single weekend."
+    },
+    {
+      "speaker": "B",
+      "text": "We should really talk to them or leave a polite note on their door."
+    },
+    {
+      "speaker": "A",
+      "text": "I think talking to them in person is a better idea. Let us go up there later.",
+      "audio_text": "I think talking to them in person is a better idea. Let us go up there later."
+    },
+    {
+      "speaker": "B",
+      "text": "Sounds good to me. I just want them to turn the bass down a little bit."
+    },
+    {
+      "speaker": "A",
+      "text": "Exactly. We all need to get a good night's sleep before Monday.",
+      "audio_text": "Exactly. We all need to get a good night's sleep before Monday."
+    },
+    {
+      "speaker": "B",
+      "text": "I couldn't agree more. Let's head up there right after we finish eating."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "keep someone awake",
+      "meaning": "（人）を眠らせない、起こしておく"
+    },
+    {
+      "phrase": "get out of hand",
+      "meaning": "手に負えなくなる、度を越す"
+    },
+    {
+      "phrase": "in person",
+      "meaning": "直接会って、対面で"
+    },
+    {
+      "phrase": "a good night's sleep",
+      "meaning": "ぐっすり眠ること、十分な睡眠"
+    }
+  ]
+}

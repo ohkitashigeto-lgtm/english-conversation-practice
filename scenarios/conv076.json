@@ -1,0 +1,61 @@
+{
+  "id": 76,
+  "title": "鍵の紛失と遅刻の危機",
+  "situation": "外出前に鍵が見当たらず焦っているところを、ルームメイトが一緒に探してあげる場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Have you seen my keys anywhere? I can't find them and I'm running late.",
+      "audio_text": "Have you seen my keys anywhere? I cannot find them and I am running late."
+    },
+    {
+      "speaker": "B",
+      "text": "Did you check the kitchen counter? You usually leave them there."
+    },
+    {
+      "speaker": "A",
+      "text": "I already looked there. I swear they have just vanished into thin air.",
+      "audio_text": "I already looked there. I swear they have just vanished into thin air."
+    },
+    {
+      "speaker": "B",
+      "text": "Take a deep breath. Let's retrace your steps from last night."
+    },
+    {
+      "speaker": "A",
+      "text": "I came home, took off my jacket, and put my bag on the sofa.",
+      "audio_text": "I came home, took off my jacket, and put my bag on the sofa."
+    },
+    {
+      "speaker": "B",
+      "text": "Check the pockets of your jacket. Sometimes they fall in there."
+    },
+    {
+      "speaker": "A",
+      "text": "Oh my goodness, here they are! You are an absolute lifesaver.",
+      "audio_text": "Oh my goodness, here they are! You are an absolute lifesaver."
+    },
+    {
+      "speaker": "B",
+      "text": "Glad I could help. You better hurry up and catch your train."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "running late",
+      "meaning": "予定より遅れている、遅刻しそうになっている"
+    },
+    {
+      "phrase": "vanish into thin air",
+      "meaning": "跡形もなく消え失せる、神隠しに遭う"
+    },
+    {
+      "phrase": "retrace one's steps",
+      "meaning": "来た道を戻る、記憶をたどって行動を振り返る"
+    },
+    {
+      "phrase": "absolute lifesaver",
+      "meaning": "（困っている時に助けてくれた人に対して）まさに命の恩人"
+    }
+  ]
+}

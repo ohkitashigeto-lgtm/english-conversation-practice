@@ -1,0 +1,61 @@
+{
+  "id": 11,
+  "title": "スポーツジムの入会案内",
+  "situation": "スポーツジムの受付で、月額料金や施設の案内を受け、入会を決める場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Welcome to Fit Life Gym. Are you looking to sign up for a membership today?",
+      "audio_text": "Welcome to Fit Life Gym. Are you looking to sign up for a membership today?"
+    },
+    {
+      "speaker": "B",
+      "text": "Hi, yes. I'd like to get some information about your monthly rates."
+    },
+    {
+      "speaker": "A",
+      "text": "We offer a month-to-month plan for $50, with a one-time initiation fee. Would you like me to show you around?",
+      "audio_text": "We offer a month to month plan for fifty dollars, with a one time initiation fee. Would you like me to show you around?"
+    },
+    {
+      "speaker": "B",
+      "text": "That sounds reasonable. Yes, a quick tour would be great."
+    },
+    {
+      "speaker": "A",
+      "text": "Right this way. As you can see, we have plenty of free weights and cardio machines.",
+      "audio_text": "Right this way. As you can see, we have plenty of free weights and cardio machines."
+    },
+    {
+      "speaker": "B",
+      "text": "It looks very clean. What time do you usually close on weekdays?"
+    },
+    {
+      "speaker": "A",
+      "text": "We stay open until midnight from Monday to Friday. Let's go back to the front desk to get you registered.",
+      "audio_text": "We stay open until midnight from Monday to Friday. Let us go back to the front desk to get you registered."
+    },
+    {
+      "speaker": "B",
+      "text": "Perfect. Let's do the month-to-month plan, please."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "sign up for",
+      "meaning": "〜に申し込む、入会する"
+    },
+    {
+      "phrase": "month-to-month plan",
+      "meaning": "（年契約縛りがない）月ごとの契約プラン"
+    },
+    {
+      "phrase": "initiation fee",
+      "meaning": "入会金、初期費用"
+    },
+    {
+      "phrase": "show you around",
+      "meaning": "（施設などを）案内して回る"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": 6,
+  "title": "カフェでの注文",
+  "situation": "カフェで店員に飲み物と食べ物を注文し、持ち帰りと店内で飲食するものを分けて伝える場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Hi there! What can I get started for you today?",
+      "audio_text": "Hi there. What can I get started for you today?"
+    },
+    {
+      "speaker": "B",
+      "text": "I'll have a medium iced latte with oat milk, please."
+    },
+    {
+      "speaker": "A",
+      "text": "Sure thing. Would you like to add any flavored syrup to that?",
+      "audio_text": "Sure thing. Would you like to add any flavored syrup to that?"
+    },
+    {
+      "speaker": "B",
+      "text": "Just a pump of vanilla, please. And I'll take a blueberry muffin to go."
+    },
+    {
+      "speaker": "A",
+      "text": "Alright, one iced vanilla latte with oat milk and a muffin. Is that for here or to go?",
+      "audio_text": "Alright, one iced vanilla latte with oat milk and a muffin. Is that for here or to go?"
+    },
+    {
+      "speaker": "B",
+      "text": "Actually, the coffee is for here, but the muffin is to go."
+    },
+    {
+      "speaker": "A",
+      "text": "Got it. Your total comes to $8.50. I'll have that right out for you at the end of the bar.",
+      "audio_text": "Got it. Your total comes to eight dollars and fifty cents. I will have that right out for you at the end of the bar."
+    },
+    {
+      "speaker": "B",
+      "text": "Great, here's my card. Thanks."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "get started for you",
+      "meaning": "（注文を）伺い始める、承る"
+    },
+    {
+      "phrase": "to go",
+      "meaning": "持ち帰り用の"
+    },
+    {
+      "phrase": "for here",
+      "meaning": "店内で飲食する"
+    },
+    {
+      "phrase": "total comes to",
+      "meaning": "合計金額が〜になる"
+    }
+  ]
+}

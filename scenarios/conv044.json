@@ -1,0 +1,57 @@
+{
+  "id": 44,
+  "title": "一日の業務の締めくくり",
+  "situation": "夕方、残業をするかどうか話し合い、業務を切り上げて帰宅しようとする場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Are you planning to work overtime tonight?",
+      "audio_text": "Are you planning to work overtime tonight?"
+    },
+    {
+      "speaker": "B",
+      "text": "No, I'm trying to wrap things up and leave on time."
+    },
+    {
+      "speaker": "A",
+      "text": "Me too. It has been a very long and exhausting day.",
+      "audio_text": "Me too. It has been a very long and exhausting day."
+    },
+    {
+      "speaker": "B",
+      "text": "Did you manage to finish writing the proposal?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, I just sent it to the client for review.",
+      "audio_text": "Yes, I just sent it to the client for review."
+    },
+    {
+      "speaker": "B",
+      "text": "Great job. We definitely deserve a break after this week."
+    },
+    {
+      "speaker": "A",
+      "text": "Absolutely. Have a great evening and I will see you tomorrow.",
+      "audio_text": "Absolutely. Have a great evening and I will see you tomorrow."
+    },
+    {
+      "speaker": "B",
+      "text": "You too! Get some rest tonight."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "work overtime",
+      "meaning": "残業する"
+    },
+    {
+      "phrase": "wrap things up",
+      "meaning": "仕事を切り上げる、まとめる"
+    },
+    {
+      "phrase": "leave on time",
+      "meaning": "定時で帰る、退社する"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": 36,
+  "title": "クレーム対応のエスカレーション",
+  "situation": "顧客からの厳しいクレーム電話を終えた直後、同僚に状況を共有し上司への報告準備を手伝ってもらう場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I just got off the phone with Mr. Davis. He was furious about the delivery delay.",
+      "audio_text": "I just got off the phone with Mister Davis. He was furious about the delivery delay."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh no. What did you tell him?"
+    },
+    {
+      "speaker": "A",
+      "text": "I apologized profusely, but we might need to escalate the issue to the manager.",
+      "audio_text": "I apologized profusely, but we might need to escalate the issue to the manager."
+    },
+    {
+      "speaker": "B",
+      "text": "Good call. It's better to keep management in the loop early on."
+    },
+    {
+      "speaker": "A",
+      "text": "Could you draft a brief summary of the situation for me while I check the logs?",
+      "audio_text": "Could you draft a brief summary of the situation for me while I check the logs?"
+    },
+    {
+      "speaker": "B",
+      "text": "I can do that right away. Do you need the entire timeline included?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, please include all the key dates. We need to cover our bases.",
+      "audio_text": "Yes, please include all the key dates. We need to cover our bases."
+    },
+    {
+      "speaker": "B",
+      "text": "Understood. I'll send the draft over to you in about fifteen minutes."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "get off the phone with",
+      "meaning": "〜との電話を切る、電話を終える"
+    },
+    {
+      "phrase": "escalate the issue",
+      "meaning": "問題を（上司や上位部門に）エスカレーションする、報告して対応を仰ぐ"
+    },
+    {
+      "phrase": "keep management in the loop",
+      "meaning": "経営陣（上司）に常に情報を共有しておく"
+    },
+    {
+      "phrase": "cover our bases",
+      "meaning": "万全を期す、抜かりなく準備する（野球の「全ベースをカバーする」に由来）"
+    }
+  ]
+}

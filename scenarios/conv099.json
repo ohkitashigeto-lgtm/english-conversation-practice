@@ -1,0 +1,61 @@
+{
+  "id": 99,
+  "title": "休暇の予定と業務のフォロー",
+  "situation": "来月休暇を取る予定の同僚から、不在中の業務のフォローアップを頼まれる場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I'm planning to take some time off next month to visit my family.",
+      "audio_text": "I am planning to take some time off next month to visit my family."
+    },
+    {
+      "speaker": "B",
+      "text": "That sounds wonderful. How long will you be away?"
+    },
+    {
+      "speaker": "A",
+      "text": "Just for a week. Would you be able to cover for me while I'm gone?",
+      "audio_text": "Just for a week. Would you be able to cover for me while I am gone?"
+    },
+    {
+      "speaker": "B",
+      "text": "Of course. Just make sure to send me your pending tasks before you leave."
+    },
+    {
+      "speaker": "A",
+      "text": "Thank you so much. I will wrap up the monthly report by this Friday.",
+      "audio_text": "Thank you so much. I will wrap up the monthly report by this Friday."
+    },
+    {
+      "speaker": "B",
+      "text": "Take your time. We don't have any major deadlines coming up anyway."
+    },
+    {
+      "speaker": "A",
+      "text": "I really appreciate it. I'll bring you back some nice chocolates from my hometown.",
+      "audio_text": "I really appreciate it. I will bring you back some nice chocolates from my hometown."
+    },
+    {
+      "speaker": "B",
+      "text": "You don't have to do that, but I won't say no to chocolate!"
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "take time off",
+      "meaning": "（仕事などの）休みをとる"
+    },
+    {
+      "phrase": "cover for",
+      "meaning": "（人）の代わりを務める、仕事のカバーをする"
+    },
+    {
+      "phrase": "wrap up",
+      "meaning": "仕事を片付ける、締めくくる"
+    },
+    {
+      "phrase": "coming up",
+      "meaning": "（予定などが）近づいている、迫っている"
+    }
+  ]
+}

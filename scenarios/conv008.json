@@ -1,0 +1,61 @@
+{
+  "id": 8,
+  "title": "洋服の返品手続き",
+  "situation": "アパレルショップで、サイズが合わなかった服を返品し、クレジットカードへ返金してもらう場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Hello! How can I help you today? Are you making a return or an exchange?",
+      "audio_text": "Hello! How can I help you today? Are you making a return or an exchange?"
+    },
+    {
+      "speaker": "B",
+      "text": "Hi, I'd like to return this sweater. It doesn't quite fit me right."
+    },
+    {
+      "speaker": "A",
+      "text": "I can certainly help you with that. Do you have the original receipt with you?",
+      "audio_text": "I can certainly help you with that. Do you have the original receipt with you?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, here is the receipt and the card I used for the purchase."
+    },
+    {
+      "speaker": "A",
+      "text": "Thank you. It looks like the tags are still attached, so I can process a full refund to your original payment method.",
+      "audio_text": "Thank you. It looks like the tags are still attached, so I can process a full refund to your original payment method."
+    },
+    {
+      "speaker": "B",
+      "text": "That sounds good. How long will it take for the funds to show up?"
+    },
+    {
+      "speaker": "A",
+      "text": "It usually takes 3 to 5 business days to reflect on your account statement. Here is your return confirmation.",
+      "audio_text": "It usually takes three to five business days to reflect on your account statement. Here is your return confirmation."
+    },
+    {
+      "speaker": "B",
+      "text": "Excellent. Thank you for your quick assistance."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "make a return",
+      "meaning": "返品する"
+    },
+    {
+      "phrase": "process a full refund",
+      "meaning": "全額返金の手続きをする"
+    },
+    {
+      "phrase": "original payment method",
+      "meaning": "元の支払い方法（決済に使用したカードなど）"
+    },
+    {
+      "phrase": "reflect on your account statement",
+      "meaning": "利用明細（口座）に反映される"
+    }
+  ]
+}

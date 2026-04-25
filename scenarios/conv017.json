@@ -1,0 +1,61 @@
+{
+  "id": 17,
+  "title": "ネット回線の障害対応",
+  "situation": "自宅のインターネットが繋がらなくなり、プロバイダのカスタマーサポートに電話をして状況を確認する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Thank you for calling Global Net customer service. This is Mark. How can I assist you?",
+      "audio_text": "Thank you for calling Global Net customer service. This is Mark. How can I assist you?"
+    },
+    {
+      "speaker": "B",
+      "text": "Hi, my home internet has been down since early this morning."
+    },
+    {
+      "speaker": "A",
+      "text": "I apologize for the inconvenience. Could you please provide your account number?",
+      "audio_text": "I apologize for the inconvenience. Could you please provide your account number?"
+    },
+    {
+      "speaker": "B",
+      "text": "Sure, it is 987654321."
+    },
+    {
+      "speaker": "A",
+      "text": "Thank you. It looks like there is a service outage in your area. Our technicians are currently working on it.",
+      "audio_text": "Thank you. It looks like there is a service outage in your area. Our technicians are currently working on it."
+    },
+    {
+      "speaker": "B",
+      "text": "Do you have an estimated time for when it will be fixed?"
+    },
+    {
+      "speaker": "A",
+      "text": "We expect it to be back up and running within two hours. We appreciate your patience.",
+      "audio_text": "We expect it to be back up and running within two hours. We appreciate your patience."
+    },
+    {
+      "speaker": "B",
+      "text": "Okay, I guess I'll just have to wait. Thanks for the update."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "has been down",
+      "meaning": "（システムやネットが）ダウンしている、接続が切れている"
+    },
+    {
+      "phrase": "service outage",
+      "meaning": "通信障害、サービス停止"
+    },
+    {
+      "phrase": "estimated time",
+      "meaning": "予想される時間、目安の時間"
+    },
+    {
+      "phrase": "up and running",
+      "meaning": "（システムなどが）正常に稼働して、復旧して"
+    }
+  ]
+}

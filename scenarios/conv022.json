@@ -1,0 +1,61 @@
+{
+  "id": 22,
+  "title": "光熱費の精算",
+  "situation": "立て替えていた電気代の金額をルームメイトに伝え、スマホの送金アプリ等で割り勘にする場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Hey, I just paid the electricity bill for this month. It was higher than usual.",
+      "audio_text": "Hey, I just paid the electricity bill for this month. It was higher than usual."
+    },
+    {
+      "speaker": "B",
+      "text": "Really? How much was it? I'll transfer my half right now."
+    },
+    {
+      "speaker": "A",
+      "text": "It came to eighty dollars in total, so your share is forty.",
+      "audio_text": "It came to eighty dollars in total, so your share is forty."
+    },
+    {
+      "speaker": "B",
+      "text": "Got it. I just sent you the money. Did you get the notification?"
+    },
+    {
+      "speaker": "A",
+      "text": "Let me check my phone. Yes, it went through. Thanks for the quick payment.",
+      "audio_text": "Let me check my phone. Yes, it went through. Thanks for the quick payment."
+    },
+    {
+      "speaker": "B",
+      "text": "No worries. By the way, is the rent due next Tuesday?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yeah, the landlord sent a reminder yesterday. Make sure you have enough in your account.",
+      "audio_text": "Yeah, the landlord sent a reminder yesterday. Make sure you have enough in your account."
+    },
+    {
+      "speaker": "B",
+      "text": "I'm all set. I'll transfer the rent to you on Monday morning."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "electricity bill",
+      "meaning": "電気代"
+    },
+    {
+      "phrase": "transfer my half",
+      "meaning": "自分の半分（の額）を送金する"
+    },
+    {
+      "phrase": "went through",
+      "meaning": "（送金や決済が）無事に処理された、完了した"
+    },
+    {
+      "phrase": "due next Tuesday",
+      "meaning": "次の火曜日が支払い期限（締め切り）である"
+    }
+  ]
+}

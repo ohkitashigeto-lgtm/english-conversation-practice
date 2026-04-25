@@ -1,0 +1,61 @@
+{
+  "id": 10,
+  "title": "スーパーのレジ打ち",
+  "situation": "スーパーマーケットのレジで、商品の精算とポイントカードの有無、支払い方法についてやり取りする場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Hello, did you find everything you were looking for today?",
+      "audio_text": "Hello, did you find everything you were looking for today?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, I did. I just need to get these groceries rung up."
+    },
+    {
+      "speaker": "A",
+      "text": "Great. Do you have our store loyalty card with you?",
+      "audio_text": "Great. Do you have our store loyalty card with you?"
+    },
+    {
+      "speaker": "B",
+      "text": "No, I don't have one. I'll just pay in cash."
+    },
+    {
+      "speaker": "A",
+      "text": "No problem. Your total comes to $42.50.",
+      "audio_text": "No problem. Your total comes to forty two dollars and fifty cents."
+    },
+    {
+      "speaker": "B",
+      "text": "Here is a fifty-dollar bill. You can keep the change."
+    },
+    {
+      "speaker": "A",
+      "text": "Thank you. Here is your receipt in the bag. Have a wonderful day.",
+      "audio_text": "Thank you. Here is your receipt in the bag. Have a wonderful day."
+    },
+    {
+      "speaker": "B",
+      "text": "Thanks, you too."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "ring up",
+      "meaning": "（商品を）レジ打ちする、精算する"
+    },
+    {
+      "phrase": "loyalty card",
+      "meaning": "ポイントカード、会員カード"
+    },
+    {
+      "phrase": "pay in cash",
+      "meaning": "現金で支払う"
+    },
+    {
+      "phrase": "keep the change",
+      "meaning": "お釣りはとっておいて（チップとして渡す際の決まり文句）"
+    }
+  ]
+}

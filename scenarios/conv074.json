@@ -1,0 +1,61 @@
+{
+  "id": 74,
+  "title": "部屋の温度調整",
+  "situation": "部屋のエアコンが効きすぎて寒いため、温度を上げてもいいかルームメイトと相談する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Is it just me, or is it freezing in here? I'm shivering.",
+      "audio_text": "Is it just me, or is it freezing in here? I am shivering."
+    },
+    {
+      "speaker": "B",
+      "text": "Really? I actually feel pretty warm. I turned the air conditioner down a bit earlier."
+    },
+    {
+      "speaker": "A",
+      "text": "Can we meet in the middle and turn it up a few degrees?",
+      "audio_text": "Can we meet in the middle and turn it up a few degrees?"
+    },
+    {
+      "speaker": "B",
+      "text": "Sure, I can just put on a t-shirt. I don't want you to freeze."
+    },
+    {
+      "speaker": "A",
+      "text": "I appreciate it. I'll grab a sweater from my room just in case.",
+      "audio_text": "I appreciate it. I will grab a sweater from my room just in case."
+    },
+    {
+      "speaker": "B",
+      "text": "Good idea. The weather has been so unpredictable lately."
+    },
+    {
+      "speaker": "A",
+      "text": "I know. We should probably get the heater checked before winter really sets in.",
+      "audio_text": "I know. We should probably get the heater checked before winter really sets in."
+    },
+    {
+      "speaker": "B",
+      "text": "I'll call the landlord tomorrow and ask him to send a maintenance guy."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "meet in the middle",
+      "meaning": "妥協する、間をとる"
+    },
+    {
+      "phrase": "turn it up",
+      "meaning": "（温度や音量を）上げる"
+    },
+    {
+      "phrase": "just in case",
+      "meaning": "念のため、万が一に備えて"
+    },
+    {
+      "phrase": "set in",
+      "meaning": "（季節や悪天候などが）本格的に始まる"
+    }
+  ]
+}

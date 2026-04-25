@@ -1,0 +1,57 @@
+{
+  "id": 65,
+  "title": "脆弱性スキャナの初期設定",
+  "situation": "新しく導入した脆弱性スキャナの本番環境向け設定と、スキャン実行のタイミングについて相談する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Did you finish setting up the new vulnerability scanner?",
+      "audio_text": "Did you finish setting up the new vulnerability scanner?"
+    },
+    {
+      "speaker": "B",
+      "text": "Almost. I am just tweaking the scan policies for the production environment."
+    },
+    {
+      "speaker": "A",
+      "text": "Make sure you schedule the scans during off-peak hours to avoid performance issues.",
+      "audio_text": "Make sure you schedule the scans during off peak hours to avoid performance issues."
+    },
+    {
+      "speaker": "B",
+      "text": "Good point. I will set it to run at two in the morning."
+    },
+    {
+      "speaker": "A",
+      "text": "Also, remember to whitelist our internal monitoring tools so they don't get blocked.",
+      "audio_text": "Also, remember to whitelist our internal monitoring tools so they do not get blocked."
+    },
+    {
+      "speaker": "B",
+      "text": "I already took care of that. The firewall rules are fully updated."
+    },
+    {
+      "speaker": "A",
+      "text": "Great job. Let me know when the first baseline report is ready.",
+      "audio_text": "Great job. Let me know when the first baseline report is ready."
+    },
+    {
+      "speaker": "B",
+      "text": "Will do. I should have it on your desk by tomorrow morning."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "off-peak hours",
+      "meaning": "オフピーク時、利用者が少ない時間帯"
+    },
+    {
+      "phrase": "take care of",
+      "meaning": "〜を処理する、対応する"
+    },
+    {
+      "phrase": "baseline report",
+      "meaning": "ベースラインレポート（基準となる初期状態の報告書）"
+    }
+  ]
+}

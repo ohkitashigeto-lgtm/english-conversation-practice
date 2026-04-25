@@ -1,0 +1,61 @@
+{
+  "id": 5,
+  "title": "ホテルのチェックイン",
+  "situation": "ホテルのフロントで、予約済みの客がチェックイン手続きと朝食やチェックアウト時間の確認を行う場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Good afternoon. Welcome to the Grand Hotel. How can I help you today?",
+      "audio_text": "Good afternoon. Welcome to the Grand Hotel. How can I help you today?"
+    },
+    {
+      "speaker": "B",
+      "text": "Hi, I have a reservation under the name John Smith."
+    },
+    {
+      "speaker": "A",
+      "text": "Let me pull up your reservation. Ah, yes, Mr. Smith. A single room for three nights. Could I have your ID and a credit card for incidentals?",
+      "audio_text": "Let me pull up your reservation. Ah, yes, Mister Smith. A single room for three nights. Could I have your I D and a credit card for incidentals?"
+    },
+    {
+      "speaker": "B",
+      "text": "Here you go. Is breakfast included in the rate?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, a complimentary breakfast is served from 6:00 to 10:00 every morning in the lobby. Here is your room key. You are in room 402.",
+      "audio_text": "Yes, a complimentary breakfast is served from six to ten every morning in the lobby. Here is your room key. You are in room four zero two."
+    },
+    {
+      "speaker": "B",
+      "text": "Perfect. What time is check-out on Thursday?"
+    },
+    {
+      "speaker": "A",
+      "text": "Check-out is at 11:00 AM. Please let us know if you need any assistance with your luggage. Enjoy your stay!",
+      "audio_text": "Check out is at eleven A M. Please let us know if you need any assistance with your luggage. Enjoy your stay!"
+    },
+    {
+      "speaker": "B",
+      "text": "Thank you very much. I will."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "reservation under the name",
+      "meaning": "〜という名前での予約"
+    },
+    {
+      "phrase": "pull up",
+      "meaning": "（データや予約情報を）コンピュータの画面に呼び出す"
+    },
+    {
+      "phrase": "credit card for incidentals",
+      "meaning": "（ホテルなどで）雑費・個人的な支払いの保証のためのクレジットカード"
+    },
+    {
+      "phrase": "complimentary breakfast",
+      "meaning": "無料の（宿泊料金に含まれた）朝食"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": 13,
+  "title": "薬局での処方箋の受け取り",
+  "situation": "薬局の窓口で、本人確認をして処方薬を受け取り、服用時の注意点を聞く場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Hello, are you picking up a prescription or dropping one off?",
+      "audio_text": "Hello, are you picking up a prescription or dropping one off?"
+    },
+    {
+      "speaker": "B",
+      "text": "I'm here to pick up a prescription for Michael Johnson."
+    },
+    {
+      "speaker": "A",
+      "text": "Let me check our system. Could you verify your date of birth for me, please?",
+      "audio_text": "Let me check our system. Could you verify your date of birth for me, please?"
+    },
+    {
+      "speaker": "B",
+      "text": "Sure, it's October 12th, 1985."
+    },
+    {
+      "speaker": "A",
+      "text": "Thank you. Here are your antibiotics. Make sure you take them with food to avoid an upset stomach.",
+      "audio_text": "Thank you. Here are your antibiotics. Make sure you take them with food to avoid an upset stomach."
+    },
+    {
+      "speaker": "B",
+      "text": "Got it. Are there any common side effects I should be aware of?"
+    },
+    {
+      "speaker": "A",
+      "text": "You might feel a little drowsy, so it is best to avoid driving right after taking it. Do you have any other questions?",
+      "audio_text": "You might feel a little drowsy, so it is best to avoid driving right after taking it. Do you have any other questions?"
+    },
+    {
+      "speaker": "B",
+      "text": "No, that covers everything. Thank you for the advice."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "pick up a prescription",
+      "meaning": "処方薬を受け取る"
+    },
+    {
+      "phrase": "date of birth",
+      "meaning": "生年月日"
+    },
+    {
+      "phrase": "take with food",
+      "meaning": "食後に服用する、食べ物と一緒に摂る"
+    },
+    {
+      "phrase": "side effects",
+      "meaning": "副作用"
+    }
+  ]
+}

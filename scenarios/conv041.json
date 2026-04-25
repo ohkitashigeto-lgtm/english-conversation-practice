@@ -1,0 +1,61 @@
+{
+  "id": 41,
+  "title": "プロジェクトの進捗遅れ",
+  "situation": "進行中のプロジェクトが予定より遅れている原因について同僚と状況を確認する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "How is the new marketing project coming along?",
+      "audio_text": "How is the new marketing project coming along?"
+    },
+    {
+      "speaker": "B",
+      "text": "To be honest, we are falling behind schedule a little bit."
+    },
+    {
+      "speaker": "A",
+      "text": "That is not good. What seems to be the bottleneck?",
+      "audio_text": "That is not good. What seems to be the bottleneck?"
+    },
+    {
+      "speaker": "B",
+      "text": "We are still waiting for the design team to send the final assets."
+    },
+    {
+      "speaker": "A",
+      "text": "I see. Let me reach out to them and speed things up.",
+      "audio_text": "I see. Let me reach out to them and speed things up."
+    },
+    {
+      "speaker": "B",
+      "text": "That would be a lifesaver. We really need to meet the deadline."
+    },
+    {
+      "speaker": "A",
+      "text": "I will keep you posted as soon as I hear back from them.",
+      "audio_text": "I will keep you posted as soon as I hear back from them."
+    },
+    {
+      "speaker": "B",
+      "text": "Thanks, I appreciate your help with this."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "falling behind schedule",
+      "meaning": "予定より遅れている"
+    },
+    {
+      "phrase": "reach out to",
+      "meaning": "〜に連絡を取る、働きかける"
+    },
+    {
+      "phrase": "meet the deadline",
+      "meaning": "締め切りに間に合わせる、守る"
+    },
+    {
+      "phrase": "keep you posted",
+      "meaning": "（状況の変化を）随時知らせる、報告する"
+    }
+  ]
+}

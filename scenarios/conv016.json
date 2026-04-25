@@ -1,0 +1,61 @@
+{
+  "id": 16,
+  "title": "郵便局での荷物発送",
+  "situation": "郵便局の窓口で、海外宛の荷物の重さを量り、配送方法（通常か速達か）を選ぶ場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Next in line, please. How can I help you today?",
+      "audio_text": "Next in line, please. How can I help you today?"
+    },
+    {
+      "speaker": "B",
+      "text": "I need to send this package to Canada, please."
+    },
+    {
+      "speaker": "A",
+      "text": "Put it on the scale for me. Do you want to send it by standard mail or express?",
+      "audio_text": "Put it on the scale for me. Do you want to send it by standard mail or express?"
+    },
+    {
+      "speaker": "B",
+      "text": "How long does standard mail take to get there?"
+    },
+    {
+      "speaker": "A",
+      "text": "It usually takes about two to three weeks. Express delivery guarantees arrival within five business days.",
+      "audio_text": "It usually takes about two to three weeks. Express delivery guarantees arrival within five business days."
+    },
+    {
+      "speaker": "B",
+      "text": "In that case, I'll go with express. It's a bit urgent."
+    },
+    {
+      "speaker": "A",
+      "text": "Alright. You will also need to fill out this customs declaration form before paying.",
+      "audio_text": "Alright. You will also need to fill out this customs declaration form before paying."
+    },
+    {
+      "speaker": "B",
+      "text": "No problem. I'll step aside and fill it out right now."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "Next in line",
+      "meaning": "次にお待ちの方"
+    },
+    {
+      "phrase": "put it on the scale",
+      "meaning": "（荷物を）量りに載せる"
+    },
+    {
+      "phrase": "business days",
+      "meaning": "営業日"
+    },
+    {
+      "phrase": "fill out",
+      "meaning": "（書類に）必要事項を記入する"
+    }
+  ]
+}

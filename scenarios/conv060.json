@@ -1,0 +1,61 @@
+{
+  "id": 60,
+  "title": "SIEMの誤検知対応",
+  "situation": "新しく設定したファイアウォールのルールによる大量のアラート（誤検知）について相談し、チューニングを行う場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Hey, I am seeing a lot of alerts from the new firewall rules we deployed yesterday.",
+      "audio_text": "Hey, I am seeing a lot of alerts from the new firewall rules we deployed yesterday."
+    },
+    {
+      "speaker": "B",
+      "text": "Yeah, I noticed that too. I think most of them are just false positives."
+    },
+    {
+      "speaker": "A",
+      "text": "Could you look into it and see exactly what is triggering them?",
+      "audio_text": "Could you look into it and see exactly what is triggering them?"
+    },
+    {
+      "speaker": "B",
+      "text": "Sure, I will dig into the logs and weed out the noise this morning."
+    },
+    {
+      "speaker": "A",
+      "text": "Thanks. We might need to fine-tune the detection thresholds.",
+      "audio_text": "Thanks. We might need to fine tune the detection thresholds."
+    },
+    {
+      "speaker": "B",
+      "text": "I agree. I will adjust the parameters so we do not suffer from alert fatigue."
+    },
+    {
+      "speaker": "A",
+      "text": "Keep me posted. We absolutely do not want to miss a real attack.",
+      "audio_text": "Keep me posted. We absolutely do not want to miss a real attack."
+    },
+    {
+      "speaker": "B",
+      "text": "Will do. I should have a cleaner dashboard for you by noon."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "false positives",
+      "meaning": "誤検知（正常な通信を脅威として検知してしまうこと）"
+    },
+    {
+      "phrase": "look into",
+      "meaning": "調査する、詳しく調べる"
+    },
+    {
+      "phrase": "fine-tune",
+      "meaning": "微調整する"
+    },
+    {
+      "phrase": "alert fatigue",
+      "meaning": "アラート疲労（大量の警告により重要な警告を見逃してしまう状態）"
+    }
+  ]
+}

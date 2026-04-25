@@ -1,0 +1,61 @@
+{
+  "id": 12,
+  "title": "クリーニング店への預け入れ",
+  "situation": "クリーニング店に衣類を持ち込み、汚れの確認や受け取り日、前払いの手続きを行う場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Good morning. What can I help you with today?",
+      "audio_text": "Good morning. What can I help you with today?"
+    },
+    {
+      "speaker": "B",
+      "text": "Hi, I have a few suits and a silk shirt to drop off."
+    },
+    {
+      "speaker": "A",
+      "text": "Certainly. Are there any tough stains we need to pay special attention to?",
+      "audio_text": "Certainly. Are there any tough stains we need to pay special attention to?"
+    },
+    {
+      "speaker": "B",
+      "text": "There is a small coffee stain on the sleeve of the shirt."
+    },
+    {
+      "speaker": "A",
+      "text": "We will do our best to get that out. They will be ready for pick-up by Thursday evening.",
+      "audio_text": "We will do our best to get that out. They will be ready for pick up by Thursday evening."
+    },
+    {
+      "speaker": "B",
+      "text": "Thursday is fine. Do I need to pay now or when I come back?"
+    },
+    {
+      "speaker": "A",
+      "text": "It is our store policy that you pre-pay for all dry cleaning services. That will be $30.",
+      "audio_text": "It is our store policy that you pre pay for all dry cleaning services. That will be thirty dollars."
+    },
+    {
+      "speaker": "B",
+      "text": "No problem. Here is my credit card."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "drop off",
+      "meaning": "（クリーニングや修理などに）預ける、置いていく"
+    },
+    {
+      "phrase": "tough stains",
+      "meaning": "落ちにくい汚れ、頑固なシミ"
+    },
+    {
+      "phrase": "ready for pick-up",
+      "meaning": "受け取りの準備ができている"
+    },
+    {
+      "phrase": "pre-pay",
+      "meaning": "前払いする"
+    }
+  ]
+}

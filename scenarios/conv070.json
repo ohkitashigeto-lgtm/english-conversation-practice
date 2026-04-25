@@ -1,0 +1,61 @@
+{
+  "id": 70,
+  "title": "Wi-Fiの不調と支払い",
+  "situation": "朝からインターネットの調子が悪く、ルームメイトが料金の支払いを忘れていないか確認する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Our Wi-Fi has been acting up all morning. Did you pay the internet bill?",
+      "audio_text": "Our Wi Fi has been acting up all morning. Did you pay the internet bill?"
+    },
+    {
+      "speaker": "B",
+      "text": "Oh shoot, it completely slipped my mind. I'll pay it right now."
+    },
+    {
+      "speaker": "A",
+      "text": "Please take care of it soon. I have a video meeting in half an hour.",
+      "audio_text": "Please take care of it soon. I have a video meeting in half an hour."
+    },
+    {
+      "speaker": "B",
+      "text": "I'm logging into the portal now. It should be back on shortly."
+    },
+    {
+      "speaker": "A",
+      "text": "Let me know when it goes through. I really don't want to use my mobile data.",
+      "audio_text": "Let me know when it goes through. I really do not want to use my mobile data."
+    },
+    {
+      "speaker": "B",
+      "text": "The payment is processing. You should be good to go in a few minutes."
+    },
+    {
+      "speaker": "A",
+      "text": "Thanks. Just make sure to set up auto-pay so we don't run into this again.",
+      "audio_text": "Thanks. Just make sure to set up auto pay so we do not run into this again."
+    },
+    {
+      "speaker": "B",
+      "text": "Yeah, I'll set that up right away. Sorry for the trouble."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "act up",
+      "meaning": "（機械や体の一部が）調子が悪くなる、正常に動かなくなる"
+    },
+    {
+      "phrase": "slip one's mind",
+      "meaning": "うっかり忘れる、度忘れする"
+    },
+    {
+      "phrase": "take care of",
+      "meaning": "（用事などを）済ませる、処理する"
+    },
+    {
+      "phrase": "run into",
+      "meaning": "（困難や問題に）直面する、ぶつかる"
+    }
+  ]
+}

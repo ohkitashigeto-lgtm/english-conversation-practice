@@ -1,0 +1,61 @@
+{
+  "id": 26,
+  "title": "締め切り前の業務サポート",
+  "situation": "締め切りが迫っているプロジェクトについて、同僚に少し手伝ってもらえないか相談する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Hi, are you busy right now? I'm completely swamped with this report.",
+      "audio_text": "Hi, are you busy right now? I am completely swamped with this report."
+    },
+    {
+      "speaker": "B",
+      "text": "I have a little time. What do you need help with?"
+    },
+    {
+      "speaker": "A",
+      "text": "Could you look over these slides? The deadline is fast approaching.",
+      "audio_text": "Could you look over these slides? The deadline is fast approaching."
+    },
+    {
+      "speaker": "B",
+      "text": "Sure, I can proofread them for you. When do you need them back?"
+    },
+    {
+      "speaker": "A",
+      "text": "By the end of the day, if possible. I really appreciate it.",
+      "audio_text": "By the end of the day, if possible. I really appreciate it."
+    },
+    {
+      "speaker": "B",
+      "text": "No problem at all. I'll make sure to prioritize this."
+    },
+    {
+      "speaker": "A",
+      "text": "I owe you one. Lunch is on me tomorrow.",
+      "audio_text": "I owe you one. Lunch is on me tomorrow."
+    },
+    {
+      "speaker": "B",
+      "text": "I'll hold you to that! Send the file over whenever you're ready."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "completely swamped",
+      "meaning": "完全に仕事に追われている、多忙を極める"
+    },
+    {
+      "phrase": "fast approaching",
+      "meaning": "（締め切りや予定が）急速に迫っている"
+    },
+    {
+      "phrase": "by the end of the day",
+      "meaning": "今日中に、終業時間までに"
+    },
+    {
+      "phrase": "owe someone one",
+      "meaning": "（人）に借りをつくる、恩に着る"
+    }
+  ]
+}

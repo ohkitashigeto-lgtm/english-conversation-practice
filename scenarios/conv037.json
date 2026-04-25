@@ -1,0 +1,61 @@
+{
+  "id": 37,
+  "title": "パソコンのパソコントラブル相談",
+  "situation": "作業中のパソコンがフリーズしてしまい、ITに詳しい同僚に助けを求める場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Excuse me, could you give me a hand? My laptop is acting up again.",
+      "audio_text": "Excuse me, could you give me a hand? My laptop is acting up again."
+    },
+    {
+      "speaker": "B",
+      "text": "What seems to be the problem? Is it freezing completely?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, it froze solid while I was saving a heavy document.",
+      "audio_text": "Yes, it froze solid while I was saving a heavy document."
+    },
+    {
+      "speaker": "B",
+      "text": "Have you tried forcing a restart using the power button yet?"
+    },
+    {
+      "speaker": "A",
+      "text": "I did, but it is still running very slowly. I'm afraid I might lose my work.",
+      "audio_text": "I did, but it is still running very slowly. I am afraid I might lose my work."
+    },
+    {
+      "speaker": "B",
+      "text": "Let me take a look. Sometimes clearing the background processes does the trick."
+    },
+    {
+      "speaker": "A",
+      "text": "I hope so. I am terrible at troubleshooting these technical things.",
+      "audio_text": "I hope so. I am terrible at troubleshooting these technical things."
+    },
+    {
+      "speaker": "B",
+      "text": "Don't worry, we'll get it sorted out. If not, we can call the IT helpdesk."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "give me a hand",
+      "meaning": "手を貸す、手伝う"
+    },
+    {
+      "phrase": "acting up",
+      "meaning": "（機械などが）調子が悪くなる、変な動きをする"
+    },
+    {
+      "phrase": "does the trick",
+      "meaning": "目的を達成する、うまくいく、効果がある"
+    },
+    {
+      "phrase": "get it sorted out",
+      "meaning": "（問題を）解決する、整理する"
+    }
+  ]
+}

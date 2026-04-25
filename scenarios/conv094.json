@@ -1,0 +1,61 @@
+{
+  "id": 94,
+  "title": "旅行前の冷蔵庫整理",
+  "situation": "明日から旅行に出かけるため、冷蔵庫の残り物を傷む前に食べてしまおうと相談する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I am leaving for my trip tomorrow morning, so we need to clear out the fridge.",
+      "audio_text": "I am leaving for my trip tomorrow morning, so we need to clear out the fridge."
+    },
+    {
+      "speaker": "B",
+      "text": "Good point. What do we have left that is going to expire soon?"
+    },
+    {
+      "speaker": "A",
+      "text": "There is half a carton of milk and some vegetables that will probably go bad.",
+      "audio_text": "There is half a carton of milk and some vegetables that will probably go bad."
+    },
+    {
+      "speaker": "B",
+      "text": "Why don't we make a huge stir-fry for dinner tonight to use up the veggies?"
+    },
+    {
+      "speaker": "A",
+      "text": "That sounds like a perfect idea. I can fry a couple of eggs to go with it.",
+      "audio_text": "That sounds like a perfect idea. I can fry a couple of eggs to go with it."
+    },
+    {
+      "speaker": "B",
+      "text": "Sounds delicious. Let's feast tonight so nothing goes to waste."
+    },
+    {
+      "speaker": "A",
+      "text": "I will start chopping the vegetables now so we can eat early.",
+      "audio_text": "I will start chopping the vegetables now so we can eat early."
+    },
+    {
+      "speaker": "B",
+      "text": "Thanks! I'll wash the dishes tonight so you can pack your bags."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "clear out",
+      "meaning": "（中のものを出して）空にする、片付ける"
+    },
+    {
+      "phrase": "go bad",
+      "meaning": "（食べ物が）腐る、傷む"
+    },
+    {
+      "phrase": "go to waste",
+      "meaning": "無駄になる、廃棄される"
+    },
+    {
+      "phrase": "pack one's bags",
+      "meaning": "荷造りをする"
+    }
+  ]
+}

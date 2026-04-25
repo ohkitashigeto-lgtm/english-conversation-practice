@@ -1,0 +1,57 @@
+{
+  "id": 88,
+  "title": "スーパーへの買い出し",
+  "situation": "スーパーに行くついでに、ルームメイトに何か買ってきてほしいものがないか尋ねる場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I am going to run to the supermarket to get some milk. Do you need anything?",
+      "audio_text": "I am going to run to the supermarket to get some milk. Do you need anything?"
+    },
+    {
+      "speaker": "B",
+      "text": "Actually, yes. Could you pick up a loaf of bread and some eggs?"
+    },
+    {
+      "speaker": "A",
+      "text": "Sure. Do you have a preference for the type of bread?",
+      "audio_text": "Sure. Do you have a preference for the type of bread?"
+    },
+    {
+      "speaker": "B",
+      "text": "Just regular whole wheat bread is fine. I can transfer the money to you now."
+    },
+    {
+      "speaker": "A",
+      "text": "Don't worry about it. You can just pay me back later.",
+      "audio_text": "Do not worry about it. You can just pay me back later."
+    },
+    {
+      "speaker": "B",
+      "text": "Thanks, I appreciate it. I'll make us some sandwiches for lunch when you get back."
+    },
+    {
+      "speaker": "A",
+      "text": "That sounds great. I should be back in about twenty minutes.",
+      "audio_text": "That sounds great. I should be back in about twenty minutes."
+    },
+    {
+      "speaker": "B",
+      "text": "Take your time. See you in a bit!"
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "run to the supermarket",
+      "meaning": "スーパーへさっと行ってくる"
+    },
+    {
+      "phrase": "pick up",
+      "meaning": "（お店で）買って帰る、手に入れる"
+    },
+    {
+      "phrase": "pay back",
+      "meaning": "（立て替えてもらったお金を）返す"
+    }
+  ]
+}

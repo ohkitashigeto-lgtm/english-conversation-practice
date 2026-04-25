@@ -1,0 +1,61 @@
+{
+  "id": 73,
+  "title": "家族の宿泊許可",
+  "situation": "兄弟が早朝のフライトのために、一晩だけリビングのソファで寝させてもらえないかルームメイトに許可をもらう場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Hey, do you mind if my brother crashes on our couch this Friday?",
+      "audio_text": "Hey, do you mind if my brother crashes on our couch this Friday?"
+    },
+    {
+      "speaker": "B",
+      "text": "Not at all. Is he just staying for the night?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yeah, he has an early flight the next morning, so he will be out of our hair by dawn.",
+      "audio_text": "Yeah, he has an early flight the next morning, so he will be out of our hair by dawn."
+    },
+    {
+      "speaker": "B",
+      "text": "That's completely fine. Just remind him to keep it down since I have to work early on Saturday."
+    },
+    {
+      "speaker": "A",
+      "text": "I will make sure he is quiet. I'll also wash the spare blankets tomorrow.",
+      "audio_text": "I will make sure he is quiet. I will also wash the spare blankets tomorrow."
+    },
+    {
+      "speaker": "B",
+      "text": "Great. Let me know if you guys want to order takeout for dinner that night."
+    },
+    {
+      "speaker": "A",
+      "text": "That would be awesome. I'll treat you to pizza to say thanks for letting him stay.",
+      "audio_text": "That would be awesome. I will treat you to pizza to say thanks for letting him stay."
+    },
+    {
+      "speaker": "B",
+      "text": "You don't have to do that, but I definitely won't say no to free pizza!"
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "crash on the couch",
+      "meaning": "ソファで寝る、泊めてもらう"
+    },
+    {
+      "phrase": "out of our hair",
+      "meaning": "私たちの邪魔にならないようになる、立ち去る"
+    },
+    {
+      "phrase": "keep it down",
+      "meaning": "（音や声を）静かにする"
+    },
+    {
+      "phrase": "treat someone to",
+      "meaning": "（人）に〜をごちそうする"
+    }
+  ]
+}

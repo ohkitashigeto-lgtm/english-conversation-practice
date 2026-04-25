@@ -1,0 +1,61 @@
+{
+  "id": 63,
+  "title": "ゼロトラストアーキテクチャの導入",
+  "situation": "社内ネットワークのセキュリティモデルを「ゼロトラスト」へ移行するプロジェクトの進捗とユーザーへの影響について話す場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "How is the preparation for the zero-trust architecture rollout going?",
+      "audio_text": "How is the preparation for the zero trust architecture rollout going?"
+    },
+    {
+      "speaker": "B",
+      "text": "It is moving along. We have successfully mapped all the user roles."
+    },
+    {
+      "speaker": "A",
+      "text": "Great. We need to ensure a smooth transition for the sales team.",
+      "audio_text": "Great. We need to ensure a smooth transition for the sales team."
+    },
+    {
+      "speaker": "B",
+      "text": "I have scheduled a training session to walk them through the new login process."
+    },
+    {
+      "speaker": "A",
+      "text": "Make sure you emphasize that security will not ruin their user experience.",
+      "audio_text": "Make sure you emphasize that security will not ruin their user experience."
+    },
+    {
+      "speaker": "B",
+      "text": "I will. We are keeping the authentication steps as simple as possible."
+    },
+    {
+      "speaker": "A",
+      "text": "Perfect. We cannot afford any downtime during the migration phase.",
+      "audio_text": "Perfect. We cannot afford any downtime during the migration phase."
+    },
+    {
+      "speaker": "B",
+      "text": "We will run the new system in parallel first to iron out any bugs."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "roll out",
+      "meaning": "（新システムなどを）展開する、公開する"
+    },
+    {
+      "phrase": "smooth transition",
+      "meaning": "スムーズな移行、円滑な切り替え"
+    },
+    {
+      "phrase": "user experience",
+      "meaning": "ユーザー体験（UX）"
+    },
+    {
+      "phrase": "iron out",
+      "meaning": "（問題や障害を）解決する、取り除く"
+    }
+  ]
+}

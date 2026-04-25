@@ -1,0 +1,61 @@
+{
+  "id": 95,
+  "title": "コーヒーブレイクと新しいマシン",
+  "situation": "午前中の会議が終わり、休憩室に新しく設置されたコーヒーメーカーを試しながら雑談する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I haven't seen you all morning. Do you have time to catch up over coffee?",
+      "audio_text": "I have not seen you all morning. Do you have time to catch up over coffee?"
+    },
+    {
+      "speaker": "B",
+      "text": "I'd love to. I've been stuck in back-to-back meetings since nine."
+    },
+    {
+      "speaker": "A",
+      "text": "That sounds exhausting. Let's try the new espresso machine in the break room.",
+      "audio_text": "That sounds exhausting. Let us try the new espresso machine in the break room."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, they finally installed it? I really need a strong coffee right now."
+    },
+    {
+      "speaker": "A",
+      "text": "Yeah, it was set up yesterday. A double espresso will definitely hit the spot.",
+      "audio_text": "Yeah, it was set up yesterday. A double espresso will definitely hit the spot."
+    },
+    {
+      "speaker": "B",
+      "text": "Wait, did we run out of milk? I only see sugar packets here."
+    },
+    {
+      "speaker": "A",
+      "text": "I think the office manager is buying more later. Black coffee it is, then!",
+      "audio_text": "I think the office manager is buying more later. Black coffee it is, then!"
+    },
+    {
+      "speaker": "B",
+      "text": "That works for me. It'll wake me up for the afternoon shift."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "catch up",
+      "meaning": "近況を話し合う、遅れを取り戻す"
+    },
+    {
+      "phrase": "back-to-back",
+      "meaning": "立て続けの、連続した"
+    },
+    {
+      "phrase": "hit the spot",
+      "meaning": "（飲食物が）まさに欲しかったものだ、最高に美味しい"
+    },
+    {
+      "phrase": "run out of",
+      "meaning": "〜を使い果たす、切らす"
+    }
+  ]
+}

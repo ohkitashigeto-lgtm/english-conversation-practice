@@ -1,0 +1,61 @@
+{
+  "id": 54,
+  "title": "セキュリティ監査の準備",
+  "situation": "大口クライアント向けの厳しいセキュリティ監査に向けて、ドキュメントやコンプライアンス要件の最終確認をする場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Are we ready for the comprehensive security audit for our biggest client next week?",
+      "audio_text": "Are we ready for the comprehensive security audit for our biggest client next week?"
+    },
+    {
+      "speaker": "B",
+      "text": "Almost. We still need to finalize the documentation for our data encryption standards."
+    },
+    {
+      "speaker": "A",
+      "text": "Please make sure we fully comply with all the latest privacy regulations.",
+      "audio_text": "Please make sure we fully comply with all the latest privacy regulations."
+    },
+    {
+      "speaker": "B",
+      "text": "I am cross-checking everything with the legal department right now."
+    },
+    {
+      "speaker": "A",
+      "text": "Excellent. The auditors will definitely look closely at our access control policies.",
+      "audio_text": "Excellent. The auditors will definitely look closely at our access control policies."
+    },
+    {
+      "speaker": "B",
+      "text": "I have already updated the access logs and verified all user permissions."
+    },
+    {
+      "speaker": "A",
+      "text": "It sounds like you have everything under control. Let me know if you need a hand.",
+      "audio_text": "It sounds like you have everything under control. Let me know if you need a hand."
+    },
+    {
+      "speaker": "B",
+      "text": "Thanks. I will reach out if I run into any issues during the final review."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "conduct an audit",
+      "meaning": "監査を実施する（本シナリオでは security audit として使用）"
+    },
+    {
+      "phrase": "comply with regulations",
+      "meaning": "規制（規則）を遵守する、準拠する"
+    },
+    {
+      "phrase": "cross-check",
+      "meaning": "（複数の情報源で）照合する、二重に確認する"
+    },
+    {
+      "phrase": "have everything under control",
+      "meaning": "すべて順調に管理できている、問題なく処理できている"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": 58,
+  "title": "新しいセキュリティツールの評価",
+  "situation": "テスト導入中の新しいEDR（エンドポイント防御）ツールの使い勝手や精度について意見交換する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "How is the trial going with the new endpoint detection software?",
+      "audio_text": "How is the trial going with the new endpoint detection software?"
+    },
+    {
+      "speaker": "B",
+      "text": "It is going pretty well. The user interface is much more intuitive than our current tool."
+    },
+    {
+      "speaker": "A",
+      "text": "That is good to hear. Does it generate a lot of false positives?",
+      "audio_text": "That is good to hear. Does it generate a lot of false positives?"
+    },
+    {
+      "speaker": "B",
+      "text": "Surprisingly, no. The engine seems to filter out the noise effectively."
+    },
+    {
+      "speaker": "A",
+      "text": "We should put together a cost-benefit analysis before our meeting with the manager.",
+      "audio_text": "We should put together a cost benefit analysis before our meeting with the manager."
+    },
+    {
+      "speaker": "B",
+      "text": "I already started drafting one. I can share the document with you later today."
+    },
+    {
+      "speaker": "A",
+      "text": "Thanks. Let us aim to wrap up our evaluation by the end of the week.",
+      "audio_text": "Thanks. Let us aim to wrap up our evaluation by the end of the week."
+    },
+    {
+      "speaker": "B",
+      "text": "Makes sense. I will make sure all the testing scenarios are completed by Thursday."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "false positives",
+      "meaning": "誤検知（脅威ではないものを脅威として検出すること）"
+    },
+    {
+      "phrase": "filter out the noise",
+      "meaning": "ノイズ（不要な情報や誤報）を取り除く"
+    },
+    {
+      "phrase": "cost-benefit analysis",
+      "meaning": "費用対効果の分析"
+    },
+    {
+      "phrase": "wrap up",
+      "meaning": "（作業や評価などを）まとめる、完了させる"
+    }
+  ]
+}

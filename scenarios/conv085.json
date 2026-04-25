@@ -1,0 +1,57 @@
+{
+  "id": 85,
+  "title": "宅配便の受け取り",
+  "situation": "シャワーを浴びている間に届いた荷物を、ルームメイトが代わりに受け取ってくれたことへのお礼を言う場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I missed a delivery while I was in the shower. Did you hear the doorbell?",
+      "audio_text": "I missed a delivery while I was in the shower. Did you hear the doorbell?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yeah, I got it for you. The package is on the kitchen table."
+    },
+    {
+      "speaker": "A",
+      "text": "Thanks a lot! I have been waiting for this package all week.",
+      "audio_text": "Thanks a lot! I have been waiting for this package all week."
+    },
+    {
+      "speaker": "B",
+      "text": "What did you order? It looks pretty heavy."
+    },
+    {
+      "speaker": "A",
+      "text": "Just some new dumbbells for my home workouts. I am trying to get in shape.",
+      "audio_text": "Just some new dumbbells for my home workouts. I am trying to get in shape."
+    },
+    {
+      "speaker": "B",
+      "text": "That makes sense. Let me know if you need help carrying it to your room."
+    },
+    {
+      "speaker": "A",
+      "text": "I think I can manage, but I appreciate the offer.",
+      "audio_text": "I think I can manage, but I appreciate the offer."
+    },
+    {
+      "speaker": "B",
+      "text": "No problem. Just don't drop them on the floor!"
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "miss a delivery",
+      "meaning": "（不在などで）宅配便を受け取り損ねる"
+    },
+    {
+      "phrase": "get in shape",
+      "meaning": "体調を整える、体を鍛える"
+    },
+    {
+      "phrase": "appreciate the offer",
+      "meaning": "申し出に感謝する、気遣いをありがたく思う"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": 75,
+  "title": "冷蔵庫の残り物と買い出し",
+  "situation": "冷蔵庫にあるパスタの残り物を食べていいか確認し、ついでに買い物をお願いする場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I noticed some leftover pasta in the fridge. Are you planning to eat it?",
+      "audio_text": "I noticed some leftover pasta in the fridge. Are you planning to eat it?"
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, I totally forgot about that. You can have it if you want."
+    },
+    {
+      "speaker": "A",
+      "text": "Awesome. I will heat it up for lunch. Do we have any parmesan cheese left?",
+      "audio_text": "Awesome. I will heat it up for lunch. Do we have any parmesan cheese left?"
+    },
+    {
+      "speaker": "B",
+      "text": "We might be out of it. I can run to the grocery store later."
+    },
+    {
+      "speaker": "A",
+      "text": "Don't worry about it. I can make do with just salt and pepper.",
+      "audio_text": "Do not worry about it. I can make do with just salt and pepper."
+    },
+    {
+      "speaker": "B",
+      "text": "Are you sure? I need to pick up some milk anyway."
+    },
+    {
+      "speaker": "A",
+      "text": "In that case, could you grab a bag of coffee beans too? We are running low.",
+      "audio_text": "In that case, could you grab a bag of coffee beans too? We are running low."
+    },
+    {
+      "speaker": "B",
+      "text": "No problem. I'll head out in about an hour."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "heat it up",
+      "meaning": "（料理などを）温める、温め直す"
+    },
+    {
+      "phrase": "run to the grocery store",
+      "meaning": "スーパー（食料品店）にさっと行ってくる"
+    },
+    {
+      "phrase": "make do with",
+      "meaning": "（あり合わせのもので）なんとか間に合わせる、すませる"
+    },
+    {
+      "phrase": "running low",
+      "meaning": "（在庫や残りが）少なくなっている"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": 98,
+  "title": "新しいランチスポットの開拓",
+  "situation": "お昼休みに、会社の近くに新しくできたレストランへ行ってみないかと誘う場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "It's almost noon. Do you want to go grab a bite to eat together?",
+      "audio_text": "It is almost noon. Do you want to go grab a bite to eat together?"
+    },
+    {
+      "speaker": "B",
+      "text": "Sure, I'm starving. Do you have any specific place in mind?"
+    },
+    {
+      "speaker": "A",
+      "text": "How about that new Italian restaurant across the street? I heard it is great.",
+      "audio_text": "How about that new Italian restaurant across the street? I heard it is great."
+    },
+    {
+      "speaker": "B",
+      "text": "I walked by there yesterday and it looked completely packed."
+    },
+    {
+      "speaker": "A",
+      "text": "We can call them now to see if they are fully booked for lunch.",
+      "audio_text": "We can call them now to see if they are fully booked for lunch."
+    },
+    {
+      "speaker": "B",
+      "text": "If there's a long wait, we can just go to the sandwich shop instead."
+    },
+    {
+      "speaker": "A",
+      "text": "Let me check online quickly. It looks like they have open tables, so it's worth a try.",
+      "audio_text": "Let me check online quickly. It looks like they have open tables, so it is worth a try."
+    },
+    {
+      "speaker": "B",
+      "text": "Awesome. Let me just save this document and we can head out."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "grab a bite",
+      "meaning": "軽く食事をする、軽食をとる"
+    },
+    {
+      "phrase": "have in mind",
+      "meaning": "（アイデアや計画を）考えている、念頭に置く"
+    },
+    {
+      "phrase": "fully booked",
+      "meaning": "予約でいっぱいである、満席である"
+    },
+    {
+      "phrase": "worth a try",
+      "meaning": "試してみる価値がある"
+    }
+  ]
+}

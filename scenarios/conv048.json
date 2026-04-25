@@ -1,0 +1,61 @@
+{
+  "id": 48,
+  "title": "困難な顧客要望への対応相談",
+  "situation": "顧客からの無茶なスケジュール要求に対し、どう対応すべきか同僚に相談する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Do you have a moment? I'm really struggling with this client request.",
+      "audio_text": "Do you have a moment? I am really struggling with this client request."
+    },
+    {
+      "speaker": "B",
+      "text": "Sure, what is going on? Are they being unreasonable again?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, they want us to finish the entire redesign by next Tuesday. They are asking for the moon.",
+      "audio_text": "Yes, they want us to finish the entire redesign by next Tuesday. They are asking for the moon."
+    },
+    {
+      "speaker": "B",
+      "text": "That is impossible. We need to buy some time."
+    },
+    {
+      "speaker": "A",
+      "text": "I know. How do you suggest we approach them about extending the deadline?",
+      "audio_text": "I know. How do you suggest we approach them about extending the deadline?"
+    },
+    {
+      "speaker": "B",
+      "text": "We should offer to deliver the project in phases to find a middle ground."
+    },
+    {
+      "speaker": "A",
+      "text": "That is a solid plan. I will draft an email proposing the phased approach right now.",
+      "audio_text": "That is a solid plan. I will draft an email proposing the phased approach right now."
+    },
+    {
+      "speaker": "B",
+      "text": "Let me review it before you hit send. We want to be very polite but firm."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "ask for the moon",
+      "meaning": "無い物ねだりをする、不可能な要求をする"
+    },
+    {
+      "phrase": "buy some time",
+      "meaning": "時間を稼ぐ"
+    },
+    {
+      "phrase": "find a middle ground",
+      "meaning": "妥協点を見つける、歩み寄る"
+    },
+    {
+      "phrase": "hit send",
+      "meaning": "送信ボタンを押す"
+    }
+  ]
+}

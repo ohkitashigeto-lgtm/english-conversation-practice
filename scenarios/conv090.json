@@ -1,0 +1,61 @@
+{
+  "id": 90,
+  "title": "キッチンのシンクの詰まり",
+  "situation": "キッチンのシンクが詰まって水が流れなくなっていることに気づき、ルームメイトと対処法を相談する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "The kitchen sink is completely clogged up again. The water won't drain at all.",
+      "audio_text": "The kitchen sink is completely clogged up again. The water will not drain at all."
+    },
+    {
+      "speaker": "B",
+      "text": "Really? I just cleared it out a few weeks ago."
+    },
+    {
+      "speaker": "A",
+      "text": "I know, but it is standing water now. Do we still have that plunger under the bathroom sink?",
+      "audio_text": "I know, but it is standing water now. Do we still have that plunger under the bathroom sink?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yeah, I think so. Let me go grab it for you."
+    },
+    {
+      "speaker": "A",
+      "text": "Thanks. If this doesn't work, we might have to call the landlord.",
+      "audio_text": "Thanks. If this does not work, we might have to call the landlord."
+    },
+    {
+      "speaker": "B",
+      "text": "Let's pour some boiling water down the drain first to see if it loosens things up."
+    },
+    {
+      "speaker": "A",
+      "text": "Good idea. Let me put the kettle on and we can give it a try.",
+      "audio_text": "Good idea. Let me put the kettle on and we can give it a try."
+    },
+    {
+      "speaker": "B",
+      "text": "Fingers crossed it works. I really don't want to deal with a plumber today."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "clogged up",
+      "meaning": "（パイプやシンクなどが）詰まっている"
+    },
+    {
+      "phrase": "standing water",
+      "meaning": "（排水されずに）溜まっている水"
+    },
+    {
+      "phrase": "put the kettle on",
+      "meaning": "ヤカンを火にかける、お湯を沸かす"
+    },
+    {
+      "phrase": "give it a try",
+      "meaning": "試しにやってみる"
+    }
+  ]
+}

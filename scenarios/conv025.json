@@ -1,0 +1,57 @@
+{
+  "id": 25,
+  "title": "ミーティングの準備",
+  "situation": "同僚同士で、午後に行われるクライアントとのミーティングに向けた資料の準備状況を確認し合う場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Hey, are you ready for the client meeting this afternoon?",
+      "audio_text": "Hey, are you ready for the client meeting this afternoon?"
+    },
+    {
+      "speaker": "B",
+      "text": "Almost. I just need to print out the final agenda."
+    },
+    {
+      "speaker": "A",
+      "text": "Good. Have you double-checked the sales figures on page 5?",
+      "audio_text": "Good. Have you double checked the sales figures on page five?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, I updated them this morning. The numbers are accurate."
+    },
+    {
+      "speaker": "A",
+      "text": "Great. Let's touch base one more time right before they arrive.",
+      "audio_text": "Great. Let us touch base one more time right before they arrive."
+    },
+    {
+      "speaker": "B",
+      "text": "Sounds good. I'll book the conference room just in case."
+    },
+    {
+      "speaker": "A",
+      "text": "Thanks. I'll see you at 2:00 PM then.",
+      "audio_text": "Thanks. I will see you at two P M then."
+    },
+    {
+      "speaker": "B",
+      "text": "See you later. I'll let you know when the room is set up."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "double-check",
+      "meaning": "二重チェックする、念入りに確認する"
+    },
+    {
+      "phrase": "touch base",
+      "meaning": "連絡を取り合う、状況を確認し合う（ビジネスで頻出の表現）"
+    },
+    {
+      "phrase": "book the conference room",
+      "meaning": "会議室を予約する"
+    }
+  ]
+}

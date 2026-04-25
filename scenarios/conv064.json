@@ -1,0 +1,61 @@
+{
+  "id": 64,
+  "title": "脅威インテリジェンスの評価",
+  "situation": "現在トライアル中の新しい脅威インテリジェンス（外部脅威情報）フィードの精度と、本格導入の是非について評価する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "What do you think about the new threat intelligence feed we are testing?",
+      "audio_text": "What do you think about the new threat intelligence feed we are testing?"
+    },
+    {
+      "speaker": "B",
+      "text": "It seems pretty accurate, but there is a lot of overlapping data with our old system."
+    },
+    {
+      "speaker": "A",
+      "text": "Was it easy to integrate with our current platform?",
+      "audio_text": "Was it easy to integrate with our current platform?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, the A P I connection was seamless and took only ten minutes to set up."
+    },
+    {
+      "speaker": "A",
+      "text": "Do you think it adds enough value to justify the annual subscription cost?",
+      "audio_text": "Do you think it adds enough value to justify the annual subscription cost?"
+    },
+    {
+      "speaker": "B",
+      "text": "I am still on the fence. We need a few more weeks to properly evaluate its performance."
+    },
+    {
+      "speaker": "A",
+      "text": "Let us extend the trial period if we can before making a final decision.",
+      "audio_text": "Let us extend the trial period if we can before making a final decision."
+    },
+    {
+      "speaker": "B",
+      "text": "I will contact the vendor today and ask for a two-week extension."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "integrate with",
+      "meaning": "〜と統合する、連携させる"
+    },
+    {
+      "phrase": "add value",
+      "meaning": "価値を付加する、有用性をもたらす"
+    },
+    {
+      "phrase": "on the fence",
+      "meaning": "形勢を静観している、どっちつかずで迷っている"
+    },
+    {
+      "phrase": "trial period",
+      "meaning": "試用期間、トライアル期間"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": 20,
+  "title": "家事の分担について",
+  "situation": "ゴミ出しや洗い物など、日々の家事の分担についてルームメイト同士で軽く話し合う場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Hey, whose turn is it to take out the trash? The bin is overflowing.",
+      "audio_text": "Hey, whose turn is it to take out the trash? The bin is overflowing."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, I think it's my turn. I'll take it out in a minute."
+    },
+    {
+      "speaker": "A",
+      "text": "Could you also do the dishes while you're at it? The sink is full.",
+      "audio_text": "Could you also do the dishes while you are at it? The sink is full."
+    },
+    {
+      "speaker": "B",
+      "text": "Seriously? I did them yesterday! But fine, I'll load the dishwasher."
+    },
+    {
+      "speaker": "A",
+      "text": "Thanks. Let's split the cost for some new trash bags later, we are almost out.",
+      "audio_text": "Thanks. Let us split the cost for some new trash bags later, we are almost out."
+    },
+    {
+      "speaker": "B",
+      "text": "Sounds fair to me. Remind me when we go grocery shopping."
+    },
+    {
+      "speaker": "A",
+      "text": "Will do. Anyway, what are you doing for dinner tonight?",
+      "audio_text": "Will do. Anyway, what are you doing for dinner tonight?"
+    },
+    {
+      "speaker": "B",
+      "text": "I might just order takeout. I'm too tired to cook."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "whose turn",
+      "meaning": "誰の番か（当番を確認する時の決まり文句）"
+    },
+    {
+      "phrase": "take out the trash",
+      "meaning": "ゴミを出す"
+    },
+    {
+      "phrase": "while you're at it",
+      "meaning": "（どうせ）それをするついでに"
+    },
+    {
+      "phrase": "split the cost",
+      "meaning": "費用を割り勘にする、折半する"
+    }
+  ]
+}

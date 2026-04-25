@@ -1,0 +1,65 @@
+{
+  "id": 78,
+  "title": "夜更かしと寝不足",
+  "situation": "ドラマを徹夜で見てしまい寝不足になっているルームメイトを気遣う場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "You look exhausted today. Did you pull an all-nighter again?",
+      "audio_text": "You look exhausted today. Did you pull an all nighter again?"
+    },
+    {
+      "speaker": "B",
+      "text": "Almost. I ended up binge-watching that new crime documentary until four in the morning."
+    },
+    {
+      "speaker": "A",
+      "text": "I told you not to start watching it so late! Now you are paying the price.",
+      "audio_text": "I told you not to start watching it so late! Now you are paying the price."
+    },
+    {
+      "speaker": "B",
+      "text": "I know, I know. The cliffhanger at the end of episode three was just too good."
+    },
+    {
+      "speaker": "A",
+      "text": "You really need to catch up on your sleep tonight.",
+      "audio_text": "You really need to catch up on your sleep tonight."
+    },
+    {
+      "speaker": "B",
+      "text": "That is the plan. I'm going to hit the sack as soon as I finish dinner."
+    },
+    {
+      "speaker": "A",
+      "text": "I will make sure to keep the noise down so you can rest.",
+      "audio_text": "I will make sure to keep the noise down so you can rest."
+    },
+    {
+      "speaker": "B",
+      "text": "You're the best. I definitely learned my lesson this time."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "pull an all-nighter",
+      "meaning": "徹夜する"
+    },
+    {
+      "phrase": "binge-watch",
+      "meaning": "（ドラマなどを）イッキ見する"
+    },
+    {
+      "phrase": "catch up on your sleep",
+      "meaning": "睡眠不足を取り戻す、寝だめする"
+    },
+    {
+      "phrase": "hit the sack",
+      "meaning": "床に就く、寝る"
+    },
+    {
+      "phrase": "keep the noise down",
+      "meaning": "音（声）を小さくする、静かにする"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": 49,
+  "title": "金曜夕方の業務引き継ぎと週末の挨拶",
+  "situation": "金曜日の夕方に、やり残したタスクがないか確認し合い、週末の挨拶をして退勤する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "It looks like everyone is starting to head out. Are you leaving soon?",
+      "audio_text": "It looks like everyone is starting to head out. Are you leaving soon?"
+    },
+    {
+      "speaker": "B",
+      "text": "Almost. I'm just trying to tie up a few loose ends before the weekend."
+    },
+    {
+      "speaker": "A",
+      "text": "Take your time. I'm going to call it a day and head to the train station.",
+      "audio_text": "Take your time. I am going to call it a day and head to the train station."
+    },
+    {
+      "speaker": "B",
+      "text": "Have a great weekend. Are you doing anything fun?"
+    },
+    {
+      "speaker": "A",
+      "text": "I am just going to relax at home and read a book. I'm really looking forward to it.",
+      "audio_text": "I am just going to relax at home and read a book. I am really looking forward to it."
+    },
+    {
+      "speaker": "B",
+      "text": "Sounds peaceful. I'm taking my kids to the zoo on Sunday."
+    },
+    {
+      "speaker": "A",
+      "text": "That sounds lovely. Have fun with your family, and I will see you on Monday.",
+      "audio_text": "That sounds lovely. Have fun with your family, and I will see you on Monday."
+    },
+    {
+      "speaker": "B",
+      "text": "Thanks! See you next week."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "head out",
+      "meaning": "出発する、帰る"
+    },
+    {
+      "phrase": "tie up loose ends",
+      "meaning": "未解決の仕事を片付ける、結末をつける"
+    },
+    {
+      "phrase": "call it a day",
+      "meaning": "今日はここまでに切り上げる、その日の仕事を終える"
+    },
+    {
+      "phrase": "look forward to",
+      "meaning": "〜を楽しみにする"
+    }
+  ]
+}

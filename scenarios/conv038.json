@@ -1,0 +1,61 @@
+{
+  "id": 38,
+  "title": "プレゼン資料のレビュー依頼",
+  "situation": "数日後に控えたプレゼンテーションのスライド資料を作成し、同僚に客観的なフィードバックを頼む場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Could you do me a favor and look over my presentation slides?",
+      "audio_text": "Could you do me a favor and look over my presentation slides?"
+    },
+    {
+      "speaker": "B",
+      "text": "I'd be glad to. What kind of feedback are you looking for?"
+    },
+    {
+      "speaker": "A",
+      "text": "Just a general review. Let me know if I am getting my main point across clearly.",
+      "audio_text": "Just a general review. Let me know if I am getting my main point across clearly."
+    },
+    {
+      "speaker": "B",
+      "text": "Okay. I'll pay special attention to the logical flow and the visual layout."
+    },
+    {
+      "speaker": "A",
+      "text": "I appreciate it. I feel like the conclusion section still needs some fine-tuning.",
+      "audio_text": "I appreciate it. I feel like the conclusion section still needs some fine tuning."
+    },
+    {
+      "speaker": "B",
+      "text": "I'll leave some constructive comments directly on the slides. When is the actual presentation?"
+    },
+    {
+      "speaker": "A",
+      "text": "It is scheduled for Thursday morning, so there is no rush.",
+      "audio_text": "It is scheduled for Thursday morning, so there is no rush."
+    },
+    {
+      "speaker": "B",
+      "text": "Great. I'll have the feedback back to you by tomorrow afternoon."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "look over",
+      "meaning": "（書類などを）ざっと見る、目を通す"
+    },
+    {
+      "phrase": "get one's point across",
+      "meaning": "自分の言いたいこと（要点）を相手に理解させる、伝える"
+    },
+    {
+      "phrase": "fine-tuning",
+      "meaning": "微調整"
+    },
+    {
+      "phrase": "there is no rush",
+      "meaning": "急ぎではない、急がなくていい"
+    }
+  ]
+}

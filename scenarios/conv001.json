@@ -1,0 +1,68 @@
+{
+  "title": "歯医者の予約を取る",
+  "situation": "電話で歯科医院の受付スタッフと話し、定期健診の予約を取る場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Good morning, Oak Tree Dental. How can I help you today?",
+      "audio_text": "Good morning, Oak Tree Dental. How can I help you today?"
+    },
+    {
+      "speaker": "B",
+      "text": "Hi, I'd like to make an appointment for a routine check-up."
+    },
+    {
+      "speaker": "A",
+      "text": "Certainly. Are you currently a patient with us?",
+      "audio_text": "Certainly. Are you currently a patient with us?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, I am. My name is David Brown."
+    },
+    {
+      "speaker": "A",
+      "text": "Thank you, Mr. Brown. Let me pull up your file. We have an opening next Tuesday at 10:00 AM. Does that work for you?",
+      "audio_text": "Thank you, Mister Brown. Let me pull up your file. We have an opening next Tuesday at ten A M. Does that work for you?"
+    },
+    {
+      "speaker": "B",
+      "text": "That works perfectly. I'll take that slot."
+    },
+    {
+      "speaker": "A",
+      "text": "Great. You're all set for Tuesday at 10:00 AM. We'll send you a reminder text the day before.",
+      "audio_text": "Great. You are all set for Tuesday at ten A M. We will send you a reminder text the day before."
+    },
+    {
+      "speaker": "B",
+      "text": "Sounds good. Thank you for your help!"
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "make an appointment",
+      "meaning": "（医者や美容院などの）予約を取る"
+    },
+    {
+      "phrase": "routine check-up",
+      "meaning": "定期健診"
+    },
+    {
+      "phrase": "pull up ~",
+      "meaning": "（コンピュータ画面にファイルやデータを）呼び出す、表示させる"
+    },
+    {
+      "phrase": "have an opening",
+      "meaning": "（予約の）空き枠がある"
+    },
+    {
+      "phrase": "work for ~",
+      "meaning": "〜にとって都合が良い（Does that work for you? で「それで都合は良いですか？」という定番の確認フレーズ）"
+    },
+    {
+      "phrase": "all set",
+      "meaning": "（手続きや準備が）すべて完了して"
+    }
+  ]
+}

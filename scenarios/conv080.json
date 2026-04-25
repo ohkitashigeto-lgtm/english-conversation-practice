@@ -1,0 +1,57 @@
+{
+  "id": 80,
+  "title": "光熱費の支払い確認",
+  "situation": "今月の電気代の請求書が届き、ルームメイトと割り勘の支払いについて話し合う場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I just checked the mail and we got the electricity bill for this month.",
+      "audio_text": "I just checked the mail and we got the electricity bill for this month."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, how much is it this time? I hope it's not too high."
+    },
+    {
+      "speaker": "A",
+      "text": "It's actually a bit lower than last month. It comes out to $60.",
+      "audio_text": "It is actually a bit lower than last month. It comes out to sixty dollars."
+    },
+    {
+      "speaker": "B",
+      "text": "That's a relief. I'll transfer my half to your bank account right now."
+    },
+    {
+      "speaker": "A",
+      "text": "Sounds good. Let me know when the transfer goes through so I can pay it online.",
+      "audio_text": "Sounds good. Let me know when the transfer goes through so I can pay it online."
+    },
+    {
+      "speaker": "B",
+      "text": "Just sent it. You should get a notification on your phone."
+    },
+    {
+      "speaker": "A",
+      "text": "Yep, I see it. Thanks for taking care of that so quickly.",
+      "audio_text": "Yep, I see it. Thanks for taking care of that so quickly."
+    },
+    {
+      "speaker": "B",
+      "text": "No problem at all. We should probably check the water bill next week too."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "comes out to",
+      "meaning": "（計算の結果・合計が）〜になる"
+    },
+    {
+      "phrase": "go through",
+      "meaning": "（送金や取引が）無事に完了する、処理される"
+    },
+    {
+      "phrase": "take care of",
+      "meaning": "（用事や支払いを）処理する、片付ける"
+    }
+  ]
+}

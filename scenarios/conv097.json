@@ -1,0 +1,61 @@
+{
+  "id": 97,
+  "title": "朝の渋滞と通勤トラブル",
+  "situation": "朝の通勤時にひどい渋滞に巻き込まれた同僚と、通勤の苦労について話す場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "You look a bit stressed. Did you get stuck in traffic this morning?",
+      "audio_text": "You look a bit stressed. Did you get stuck in traffic this morning?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, it was an absolute nightmare. The highway was completely blocked."
+    },
+    {
+      "speaker": "A",
+      "text": "Was there an accident? The radio mentioned a crash on the main bridge.",
+      "audio_text": "Was there an accident? The radio mentioned a crash on the main bridge."
+    },
+    {
+      "speaker": "B",
+      "text": "That explains it. Traffic was bumper to bumper for over an hour."
+    },
+    {
+      "speaker": "A",
+      "text": "I always try to leave my house by seven to beat the rush.",
+      "audio_text": "I always try to leave my house by seven to beat the rush."
+    },
+    {
+      "speaker": "B",
+      "text": "I usually do too, but my alarm didn't go off today."
+    },
+    {
+      "speaker": "A",
+      "text": "Well, at least you made it here before the big staff meeting started.",
+      "audio_text": "Well, at least you made it here before the big staff meeting started."
+    },
+    {
+      "speaker": "B",
+      "text": "Barely! I need to double-check my phone settings tonight."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "stuck in traffic",
+      "meaning": "渋滞に巻き込まれる"
+    },
+    {
+      "phrase": "bumper to bumper",
+      "meaning": "（車が）数珠つなぎの、大渋滞の"
+    },
+    {
+      "phrase": "beat the rush",
+      "meaning": "混雑を避ける、ラッシュを回避する"
+    },
+    {
+      "phrase": "go off",
+      "meaning": "（アラームや警報が）鳴る"
+    }
+  ]
+}

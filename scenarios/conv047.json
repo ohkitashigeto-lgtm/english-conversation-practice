@@ -1,0 +1,61 @@
+{
+  "id": 47,
+  "title": "新しい社内ルールの確認",
+  "situation": "新しく導入されたリモートワークの規定について、同僚と情報交換をする場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Have you read through the email about the new remote work policy?",
+      "audio_text": "Have you read through the email about the new remote work policy?"
+    },
+    {
+      "speaker": "B",
+      "text": "Not yet. Did they change the number of days we can work from home?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, they are rolling out a new system starting next month. We can do three days a week.",
+      "audio_text": "Yes, they are rolling out a new system starting next month. We can do three days a week."
+    },
+    {
+      "speaker": "B",
+      "text": "That is actually a huge improvement. When does it officially take effect?"
+    },
+    {
+      "speaker": "A",
+      "text": "It takes effect on the first of November. We just need to get manager approval.",
+      "audio_text": "It takes effect on the first of November. We just need to get manager approval."
+    },
+    {
+      "speaker": "B",
+      "text": "I will make sure to submit my request form by this Friday."
+    },
+    {
+      "speaker": "A",
+      "text": "Good idea. The HR department is going to be flooded with requests soon.",
+      "audio_text": "Good idea. The H R department is going to be flooded with requests soon."
+    },
+    {
+      "speaker": "B",
+      "text": "Definitely. I'll take care of it right after my lunch break."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "read through",
+      "meaning": "〜を通読する、最初から最後まで目を通す"
+    },
+    {
+      "phrase": "roll out",
+      "meaning": "（新しい制度や製品を）導入する、公開する"
+    },
+    {
+      "phrase": "take effect",
+      "meaning": "（法律や規則が）発効する、実施される"
+    },
+    {
+      "phrase": "take care of",
+      "meaning": "（仕事や用事を）処理する、片付ける"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": 45,
+  "title": "オンライン会議の接続テスト",
+  "situation": "重要なオンライン会議の前に、同僚とマイクや画面共有のテストを行う場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Can you hear me okay? I'm testing my new headset.",
+      "audio_text": "Can you hear me okay? I am testing my new headset."
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, I can hear you loud and clear."
+    },
+    {
+      "speaker": "A",
+      "text": "Great. Bear with me for a second while I try to share my screen.",
+      "audio_text": "Great. Bear with me for a second while I try to share my screen."
+    },
+    {
+      "speaker": "B",
+      "text": "Take your time. Let me know when you are ready."
+    },
+    {
+      "speaker": "A",
+      "text": "Okay, it should be visible now. Can you see the presentation slides?",
+      "audio_text": "Okay, it should be visible now. Can you see the presentation slides?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, it looks perfect. The layout is very clear."
+    },
+    {
+      "speaker": "A",
+      "text": "Awesome. I think we are all set for the client call at 3:00 PM.",
+      "audio_text": "Awesome. I think we are all set for the client call at three P M."
+    },
+    {
+      "speaker": "B",
+      "text": "Agreed. I'll join the waiting room five minutes early."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "loud and clear",
+      "meaning": "（音声などが）はっきりと聞こえる"
+    },
+    {
+      "phrase": "bear with me",
+      "meaning": "少々お待ちください、少し我慢して付き合ってください"
+    },
+    {
+      "phrase": "all set",
+      "meaning": "準備万端で、すべて整って"
+    }
+  ]
+}

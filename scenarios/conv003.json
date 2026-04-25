@@ -1,0 +1,64 @@
+{
+  "title": "自転車屋での修理相談",
+  "situation": "自転車屋に持ち込んだ自転車の不具合を説明し、修理の依頼と受け取りの手順を確認する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Hello! What seems to be the problem with your bike today?",
+      "audio_text": "Hello. What seems to be the problem with your bike today?"
+    },
+    {
+      "speaker": "B",
+      "text": "Hi. I think the gears are slipping, and the brakes feel a bit loose."
+    },
+    {
+      "speaker": "A",
+      "text": "Let me take a quick look. Ah, yes, the brake cables need tightening, and the derailleur might need an adjustment.",
+      "audio_text": "Let me take a quick look. Ah, yes, the brake cables need tightening, and the derailleur might need an adjustment."
+    },
+    {
+      "speaker": "B",
+      "text": "How long do you think it will take to fix?"
+    },
+    {
+      "speaker": "A",
+      "text": "I can have it ready by tomorrow afternoon. We'll give you a call when it's done.",
+      "audio_text": "I can have it ready by tomorrow afternoon. We will give you a call when it is done."
+    },
+    {
+      "speaker": "B",
+      "text": "That works for me. Should I pay now or when I pick it up?"
+    },
+    {
+      "speaker": "A",
+      "text": "You can settle the bill when you pick it up. Here is your repair ticket.",
+      "audio_text": "You can settle the bill when you pick it up. Here is your repair ticket."
+    },
+    {
+      "speaker": "B",
+      "text": "Awesome. I'll see you tomorrow."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "take a quick look",
+      "meaning": "ちょっと見る、さっと目を通す"
+    },
+    {
+      "phrase": "need tightening",
+      "meaning": "きつく締める必要がある"
+    },
+    {
+      "phrase": "give you a call",
+      "meaning": "あなたに電話をかける"
+    },
+    {
+      "phrase": "pick it up",
+      "meaning": "（修理品などを）受け取る、取りに行く"
+    },
+    {
+      "phrase": "settle the bill",
+      "meaning": "支払いをする、精算する"
+    }
+  ]
+}

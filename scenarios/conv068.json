@@ -1,0 +1,61 @@
+{
+  "id": 68,
+  "title": "シャドーITの発見と対応",
+  "situation": "他部署が会社非公認のファイル共有アプリを使用している（シャドーIT）のを発見し、急いで対策を講じる場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "I just found out the marketing team is using an unapproved file-sharing application.",
+      "audio_text": "I just found out the marketing team is using an unapproved file sharing application."
+    },
+    {
+      "speaker": "B",
+      "text": "Again? That is a classic case of shadow I T."
+    },
+    {
+      "speaker": "A",
+      "text": "We need to crack down on this before sensitive company data is leaked.",
+      "audio_text": "We need to crack down on this before sensitive company data is leaked."
+    },
+    {
+      "speaker": "B",
+      "text": "Should I block the application at the firewall level immediately?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, block it first, and then we will have a serious talk with their department head.",
+      "audio_text": "Yes, block it first, and then we will have a serious talk with their department head."
+    },
+    {
+      "speaker": "B",
+      "text": "It is always a constant battle between security and convenience."
+    },
+    {
+      "speaker": "A",
+      "text": "Tell me about it. Please generate an audit log of all files transferred so far.",
+      "audio_text": "Tell me about it. Please generate an audit log of all files transferred so far."
+    },
+    {
+      "speaker": "B",
+      "text": "I am on it. I will export the logs and send them over to you."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "shadow IT",
+      "meaning": "シャドーIT（企業が把握・許可していないITツールやサービスの使用）"
+    },
+    {
+      "phrase": "crack down on",
+      "meaning": "〜を厳しく取り締まる、断固たる処置をとる"
+    },
+    {
+      "phrase": "constant battle",
+      "meaning": "絶え間ない戦い、いたちごっこ"
+    },
+    {
+      "phrase": "Tell me about it",
+      "meaning": "（相手の不満や苦労に対して）本当にそうだね、言われなくても分かっているよ"
+    }
+  ]
+}

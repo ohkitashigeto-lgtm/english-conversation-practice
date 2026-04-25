@@ -1,0 +1,57 @@
+{
+  "id": 71,
+  "title": "トイレ掃除の当番と買い出し",
+  "situation": "今週の掃除当番を確認し、足りなくなっている掃除用品の買い出しについて話す場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Hey, it's your turn to clean the bathroom this week, right?",
+      "audio_text": "Hey, it is your turn to clean the bathroom this week, right?"
+    },
+    {
+      "speaker": "B",
+      "text": "Is it? I thought I did it last weekend before my friends came over."
+    },
+    {
+      "speaker": "A",
+      "text": "No, I took out the trash and scrubbed the shower last Sunday.",
+      "audio_text": "No, I took out the trash and scrubbed the shower last Sunday."
+    },
+    {
+      "speaker": "B",
+      "text": "My bad, you're right. I'll get to it after I finish my laundry."
+    },
+    {
+      "speaker": "A",
+      "text": "We are out of bleach, by the way. You might need to make a quick run to the store.",
+      "audio_text": "We are out of bleach, by the way. You might need to make a quick run to the store."
+    },
+    {
+      "speaker": "B",
+      "text": "Alright, I'll grab some cleaning supplies. Do we need anything else?"
+    },
+    {
+      "speaker": "A",
+      "text": "Just some toilet paper. I'll split the cost with you later.",
+      "audio_text": "Just some toilet paper. I will split the cost with you later."
+    },
+    {
+      "speaker": "B",
+      "text": "Sounds good. I'll leave the receipt on the kitchen counter."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "one's turn to",
+      "meaning": "〜する当番である、〜する番である"
+    },
+    {
+      "phrase": "make a quick run to",
+      "meaning": "（お店などに）さっと行ってくる、ひとっ走りする"
+    },
+    {
+      "phrase": "split the cost",
+      "meaning": "費用を割り勘にする、折半する"
+    }
+  ]
+}

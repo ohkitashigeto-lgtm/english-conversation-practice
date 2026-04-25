@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>英会話学習 - Web Speech API</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: #f5f7fa;
+      color: #333;
+      line-height: 1.6;
+      padding: 20px;
+    }
+    .container {
+      max-width: 640px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      overflow: hidden;
+    }
+    header {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: #fff;
+      padding: 24px;
+      text-align: center;
+    }
+    header h1 { font-size: 1.4rem; margin-bottom: 4px; }
+    header p { font-size: 0.85rem; opacity: 0.9; }
+    
+    .controls {
+      padding: 16px 24px;
+      background: #fafbfc;
+      border-bottom: 1px solid #eee;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    button {
+      background: #667eea;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    button:hover { background: #5a6fd6; }
+    button:disabled { background: #ccc; cursor: not-allowed; }
+    .status {
+      margin-left: auto;
+      font-size: 0.85rem;
+      color: #666;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .status.recording { color: #e74c3c; font-weight: bold; }
+    .pulse {
+      width: 10px; height: 10px;
+      background: #e74c3c;
+      border-radius: 50%;
+      display: none; /* デフォルト非表示 */
+      animation: pulse 1.2s infinite;
+    }
+    .status.recording .pulse { display: inline-block; }
+    @keyframes pulse {
+      0% { transform: scale(0.95); opacity: 1; }
+      50% { transform: scale(1.3); opacity: 0.6; }
+      100% { transform: scale(0.95); opacity: 1; }
+    }
+
+    .chat-area {
+      padding: 24px;
+      min-height: 320px;
+      max-height: 60vh;
+      overflow-y: auto;
+    }
+    .message {
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      animation: fadeIn 0.3s ease;
+    }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    
+    .message .speaker {
+      font-size: 0.75rem;
+      font-weight: bold;
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .message.a { align-items: flex-start; }
+    .message.a .speaker { color: #667eea; }
+    .message.a .bubble {
+      background: #eef2ff;
+      color: #333;
+      padding: 12px 16px;
+      border-radius: 16px 16px 16px 4px;
+      max-width: 85%;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    
+    .message.b { align-items: flex-end; }
+    .message.b .speaker { color: #27ae60; }
+    .message.b .bubble {
+      background: #e8f8f0;
+      color: #333;
+      padding: 12px 16px;
+      border-radius: 16px 16px 4px 16px;
+      max-width: 85%;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    
+    .user-transcript {
+      font-size: 0.85rem;
+      color: #666;
+      margin-top: 6px;
+      font-style: italic;
+      text-align: right;
+      max-width: 85%;
+    }
+
+    .collocations {
+      padding: 24px;
+      background: #fafbfc;
+      border-top: 1px solid #eee;
+      display: none;
+    }
+    .collocations.show { display: block; }
+    .collocations h2 {
+      font-size: 1.1rem;
+      margin-bottom: 12px;
+      color: #444;
+    }
+    .collo-item {
+      background: #fff;
+      border-left: 4px solid #667eea;
+      padding: 10px 14px;
+      margin-bottom: 8px;
+      border-radius: 0 8px 8px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .collo-item .phrase {
+      font-weight: bold;
+      color: #667eea;
+      font-size: 0.95rem;
+    }
+    .collo-item .meaning {
+      color: #555;
+      font-size: 0.85rem;
+      margin-top: 2px;
+    }
+
+    .empty-state {
+      text-align: center;
+      color: #999;
+      padding: 40px 20px;
+    }
+    .hint {
+      font-size: 0.8rem;
+      color: #888;
+      text-align: center;
+      padding: 8px;
+      background: #fffbe6;
+      border-bottom: 1px solid #ffe58f;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <h1>🎙️ 英会話学習</h1>
+    <p id="scene-title">レストランで注文</p>
+  </header>
+  
+  <div class="hint">
+    💡 マイクを許可してください。Aの音声を聞いたら、Bのセリフを読みながら英語で発話してください。無音を検出すると自動で次へ進みます。
+  </div>
+
+  <div class="controls">
+    <button id="btn-start" onclick="startScenario()">▶ 開始</button>
+    <button id="btn-next" onclick="forceNext()" disabled>⏭ 次へ</button>
+    <button id="btn-reset" onclick="resetScenario()" disabled>↺ リセット</button>
+    <!-- シナリオ読み込みボタン -->
+    <button id="btn-load-scenario" onclick="document.getElementById('scenario-file').click()">📂 シナリオ読み込み</button>
+    <input type="file" id="scenario-file" accept=".json" style="display:none" onchange="loadScenarioFile(this.files[0])">
+    <div class="status" id="status-text">準備完了</div>
+    <span class="pulse" id="pulse"></span>
+  </div>
+
+  <div class="chat-area" id="chat-area">
+    <div class="empty-state">
+      「開始」ボタンを押してレッスンを始めてください
+    </div>
+  </div>
+
+  <div class="collocations" id="collocations">
+    <h2>📚 今日のコロケーション</h2>
+    <div id="collo-list"></div>
+  </div>
+</div>
+
+<script>
+// ============================================
+// シナリオデータ（let で宣言し、読み込み時に上書き可能に）
+// ============================================
+let scenario = {
+  "title": "レストランで注文",
+  "situation": "友人と初めて行くイタリアンレストランで、予約なしで入店し食事を注文する",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Hi, welcome to Bella Vista! Do you have a reservation with us tonight?",
+      "audio_text": "Hi, welcome to Bella Vista! Do you have a reservation with us tonight?"
+    },
+    {
+      "speaker": "B",
+      "text": "No, we don't. Do you have a table for two available?"
+    },
+    {
+      "speaker": "A",
+      "text": "Sure thing. Right this way. Would you like to start with something to drink?",
+      "audio_text": "Sure thing. Right this way. Would you like to start with something to drink?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, could we get a bottle of sparkling water, please?"
+    },
+    {
+      "speaker": "A",
+      "text": "Absolutely. Are you ready to order, or do you need a few more minutes?",
+      "audio_text": "Absolutely. Are you ready to order, or do you need a few more minutes?"
+    },
+    {
+      "speaker": "B",
+      "text": "We're ready. I'd like to have the grilled salmon, and my friend will have the pasta."
+    },
+    {
+      "speaker": "A",
+      "text": "Great choices. I'll get that started for you right away.",
+      "audio_text": "Great choices. I'll get that started for you right away."
+    },
+    {
+      "speaker": "B",
+      "text": "Thank you. Could we also get some bread when you have a chance?"
+    }
+  ],
+  "collocations": [
+    { "phrase": "have a reservation", "meaning": "予約をしている" },
+    { "phrase": "table for two", "meaning": "2人用の席" },
+    { "phrase": "Right this way", "meaning": "こちらへどうぞ（案内する時の決まり文句）" },
+    { "phrase": "start with", "meaning": "〜から始める" },
+    { "phrase": "a bottle of", "meaning": "〜の瓶1本" },
+    { "phrase": "get that started", "meaning": "それを準備する/取り掛かる" },
+    { "phrase": "when you have a chance", "meaning": "時間がある時に/都合がついたら（気軽に頼む時の丁寧な表現）" }
+  ]
+};
+
+// ============================================
+// 状態管理
+// ============================================
+let currentIndex = 0;
+let isRunning = false;
+let recognition = null;
+
+const chatArea = document.getElementById('chat-area');
+const statusText = document.getElementById('status-text');
+const btnStart = document.getElementById('btn-start');
+const btnNext = document.getElementById('btn-next');
+const btnReset = document.getElementById('btn-reset');
+const pulse = document.getElementById('pulse');
+
+// ============================================
+// 音声合成（Aのターン）
+// ============================================
+function speak(text) {
+  return new Promise((resolve) => {
+    if (!window.speechSynthesis) {
+      alert('このブラウザは音声合成に対応していません。Chrome/Edge/Safariをお使いください。');
+      resolve();
+      return;
+    }
+    // 音声キューをクリア
+    window.speechSynthesis.cancel();
+
+    const utterance = new SpeechSynthesisUtterance(text);
+    utterance.lang = 'en-US';
+    utterance.rate = 0.92;
+    utterance.pitch = 1.0;
+
+    utterance.onend = resolve;
+    utterance.onerror = (e) => {
+      console.error('Speech error:', e);
+      resolve();
+    };
+
+    window.speechSynthesis.speak(utterance);
+  });
+}
+
+// ============================================
+// 音声認識（Bのターン：ユーザー発話待ち）
+// ============================================
+function listen() {
+  return new Promise((resolve) => {
+    const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!SpeechRecognition) {
+      alert('このブラウザは音声認識に対応していません。Chrome/Edgeをお使いください。');
+      resolve('');
+      return;
+    }
+
+    recognition = new SpeechRecognition();
+    recognition.lang = 'en-US';
+    recognition.interimResults = true;
+    recognition.maxAlternatives = 1;
+    recognition.continuous = false; // 1発話区間を認識
+
+    let finalTranscript = '';
+    let transcriptEl = null;
+
+    recognition.onstart = () => {
+      setStatus('recording', '🎤 発話を待っています...');
+    };
+
+    recognition.onresult = (event) => {
+      let interim = '';
+      for (let i = event.resultIndex; i < event.results.length; i++) {
+        const transcript = event.results[i][0].transcript;
+        if (event.results[i].isFinal) {
+          finalTranscript += transcript;
+        } else {
+          interim += transcript;
+        }
+      }
+      
+      // ユーザーの発話をリアルタイム表示
+      if (!transcriptEl) {
+        const lastMsg = chatArea.lastElementChild;
+        if (lastMsg) {
+          transcriptEl = document.createElement('div');
+          transcriptEl.className = 'user-transcript';
+          lastMsg.appendChild(transcriptEl);
+        }
+      }
+      if (transcriptEl) {
+        transcriptEl.textContent = '👤 ' + (finalTranscript + interim);
+      }
+    };
+
+    recognition.onerror = (event) => {
+      console.error('Recognition error:', event.error);
+      // エラーでも次へ進む（no-speechなど）
+      setStatus('idle', '発話終了');
+      resolve(finalTranscript);
+    };
+
+    recognition.onend = () => {
+      setStatus('idle', '発話終了');
+      resolve(finalTranscript);
+    };
+
+    recognition.start();
+  });
+}
+
+// ============================================
+// UI ヘルパー
+// ============================================
+function setStatus(type, text) {
+  statusText.textContent = text;
+  // classList で録音状態の見た目を管理（pulse の表示/非表示はCSSに任せる）
+  if (type === 'recording') {
+    statusText.classList.add('recording');
+  } else {
+    statusText.classList.remove('recording');
+  }
+}
+
+function appendMessage(speaker, text) {
+  const div = document.createElement('div');
+  div.className = `message ${speaker.toLowerCase()}`;
+  div.innerHTML = `
+    <div class="speaker">Speaker ${speaker}</div>
+    <div class="bubble">${escapeHtml(text)}</div>
+  `;
+  chatArea.appendChild(div);
+  chatArea.scrollTop = chatArea.scrollHeight;
+}
+
+function escapeHtml(text) {
+  const div = document.createElement('div');
+  div.textContent = text;
+  return div.innerHTML;
+}
+
+// ============================================
+// JSONファイル読み込み関数
+// ============================================
+function loadScenarioFile(file) {
+  if (!file) return;
+
+  const reader = new FileReader();
+  reader.onload = function(e) {
+    try {
+      const json = JSON.parse(e.target.result);
+      // 必要最低限の構造チェック
+      if (!json.title || !Array.isArray(json.dialogue) || !Array.isArray(json.collocations)) {
+        throw new Error('シナリオの形式が正しくありません。title, dialogue, collocations が必要です。');
+      }
+      json.dialogue.forEach((line, idx) => {
+        if (!line.speaker || !line.text) {
+          throw new Error(`${idx+1}番目の台詞に speaker と text が必要です。`);
+        }
+      });
+      // シナリオ更新
+      scenario = json;
+      document.getElementById('scene-title').textContent = scenario.title;
+      // UIをリセット（新しいシナリオで最初から始められる状態に）
+      resetScenario();
+      alert('シナリオを読み込みました: ' + scenario.title);
+    } catch (err) {
+      alert('シナリオの読み込みに失敗しました: ' + err.message);
+    }
+  };
+  reader.readAsText(file);
+}
+
+// ============================================
+// メインループ
+// ============================================
+async function startScenario() {
+  if (isRunning) return;
+  isRunning = true;
+  
+  btnStart.disabled = true;
+  btnNext.disabled = false;
+  btnReset.disabled = false;
+  
+  chatArea.innerHTML = '';
+  document.getElementById('collocations').classList.remove('show');
+  currentIndex = 0;
+
+  await runStep();
+}
+
+async function runStep() {
+  if (currentIndex >= scenario.dialogue.length) {
+    finishScenario();
+    return;
+  }
+
+  const line = scenario.dialogue[currentIndex];
+  
+  if (line.speaker === 'A') {
+    appendMessage('A', line.text);
+    setStatus('idle', '🔊 音声再生中...');
+    btnNext.disabled = true;
+    await speak(line.audio_text || line.text);
+    btnNext.disabled = false;
+    currentIndex++;
+    await runStep(); // 自動で次へ
+  } else {
+    appendMessage('B', line.text);
+    setStatus('idle', '👤 あなたの番です。英語で発話してください');
+    btnNext.disabled = true;
+    await listen(); // ユーザー発話待ち（無音で自動終了）
+    btnNext.disabled = false;
+    currentIndex++;
+    await runStep(); // 自動で次へ
+  }
+}
+
+function forceNext() {
+  // 現在実行中の音声合成／認識をキャンセルするだけ
+  // これによりspeak/listenのawaitが解決し、runStepのフローで自動的に次へ進む
+  if (recognition) {
+    try { recognition.stop(); } catch(e) {}
+  }
+  window.speechSynthesis.cancel();
+}
+
+function finishScenario() {
+  isRunning = false;
+  setStatus('idle', '✅ レッスン終了');
+  btnNext.disabled = true;
+  
+  // コロケーション表示
+  const colloList = document.getElementById('collo-list');
+  colloList.innerHTML = scenario.collocations.map(c => `
+    <div class="collo-item">
+      <div class="phrase">${escapeHtml(c.phrase)}</div>
+      <div class="meaning">${escapeHtml(c.meaning)}</div>
+    </div>
+  `).join('');
+  document.getElementById('collocations').classList.add('show');
+  
+  // 最下部へスクロール
+  setTimeout(() => {
+    document.getElementById('collocations').scrollIntoView({ behavior: 'smooth' });
+  }, 100);
+}
+
+function resetScenario() {
+  window.speechSynthesis.cancel();
+  if (recognition) {
+    try { recognition.stop(); } catch(e) {}
+  }
+  isRunning = false;
+  currentIndex = 0;
+  btnStart.disabled = false;
+  btnNext.disabled = true;
+  btnReset.disabled = true;
+  setStatus('idle', '準備完了');
+  chatArea.innerHTML = '<div class="empty-state">「開始」ボタンを押してレッスンを始めてください</div>';
+  document.getElementById('collocations').classList.remove('show');
+  // 現在のシナリオタイトルを再設定
+  document.getElementById('scene-title').textContent = scenario.title;
+}
+
+// ページ離脱時に音声を停止
+window.addEventListener('beforeunload', () => {
+  window.speechSynthesis.cancel();
+  if (recognition) {
+    try { recognition.stop(); } catch(e) {}
+  }
+});
+</script>
+
+</body>
+</html>

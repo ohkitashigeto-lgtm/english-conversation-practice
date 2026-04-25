@@ -1,0 +1,61 @@
+{
+  "id": 28,
+  "title": "システムトラブルの対処",
+  "situation": "共有サーバーにアクセスできなくなった問題について、同僚と状況を確認し合う場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Are you having trouble accessing the shared drive? Mine is not loading.",
+      "audio_text": "Are you having trouble accessing the shared drive? Mine is not loading."
+    },
+    {
+      "speaker": "B",
+      "text": "Yeah, I'm getting an error message too. The system must be down."
+    },
+    {
+      "speaker": "A",
+      "text": "Did anyone file a ticket with the IT support team?",
+      "audio_text": "Did anyone file a ticket with the I T support team?"
+    },
+    {
+      "speaker": "B",
+      "text": "I'm not sure. I can go ahead and submit one right now."
+    },
+    {
+      "speaker": "A",
+      "text": "Please do. I need to pull up some files for the upcoming presentation.",
+      "audio_text": "Please do. I need to pull up some files for the upcoming presentation."
+    },
+    {
+      "speaker": "B",
+      "text": "Okay, I just submitted it. They usually resolve these things quickly."
+    },
+    {
+      "speaker": "A",
+      "text": "Fingers crossed. Let me know as soon as you hear anything back.",
+      "audio_text": "Fingers crossed. Let me know as soon as you hear anything back."
+    },
+    {
+      "speaker": "B",
+      "text": "Will do. I'll give you a shout when it's back online."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "shared drive",
+      "meaning": "共有ドライブ"
+    },
+    {
+      "phrase": "file a ticket",
+      "meaning": "（IT部門などに）サポート依頼を出す、チケットを切る"
+    },
+    {
+      "phrase": "pull up",
+      "meaning": "（ファイルやデータを）画面に呼び出す、表示させる"
+    },
+    {
+      "phrase": "fingers crossed",
+      "meaning": "幸運を祈る、うまくいくように願う"
+    }
+  ]
+}

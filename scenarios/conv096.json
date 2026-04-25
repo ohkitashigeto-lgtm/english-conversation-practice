@@ -1,0 +1,57 @@
+{
+  "id": 96,
+  "title": "週末の予定と悪天候",
+  "situation": "週末の予定について話し合っている最中、天候が悪化するというニュースを共有する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "The week is finally almost over. Are you looking forward to the weekend?",
+      "audio_text": "The week is finally almost over. Are you looking forward to the weekend?"
+    },
+    {
+      "speaker": "B",
+      "text": "Absolutely. I'm planning to go hiking with some friends on Saturday."
+    },
+    {
+      "speaker": "A",
+      "text": "That sounds fun, but bear in mind that it's supposed to rain heavily.",
+      "audio_text": "That sounds fun, but bear in mind that it is supposed to rain heavily."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh really? I didn't check the weather forecast yet."
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, the news said there will be a big storm coming in from the coast.",
+      "audio_text": "Yes, the news said there will be a big storm coming in from the coast."
+    },
+    {
+      "speaker": "B",
+      "text": "That's a bummer. I guess we'll have to take a rain check on the hike."
+    },
+    {
+      "speaker": "A",
+      "text": "You could always catch a movie instead. There are some good ones playing.",
+      "audio_text": "You could always catch a movie instead. There are some good ones playing."
+    },
+    {
+      "speaker": "B",
+      "text": "Good idea. I'll text them and see if they want to do that."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "look forward to",
+      "meaning": "〜を楽しみにする"
+    },
+    {
+      "phrase": "bear in mind",
+      "meaning": "〜を心に留めておく、覚えておく"
+    },
+    {
+      "phrase": "take a rain check",
+      "meaning": "またの機会にする、延期する"
+    }
+  ]
+}

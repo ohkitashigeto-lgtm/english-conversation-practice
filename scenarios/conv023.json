@@ -1,0 +1,61 @@
+{
+  "id": 23,
+  "title": "上の階の騒音への愚痴",
+  "situation": "前日の夜に上の階の住人が騒いでいたことについて、ルームメイト同士で文句を言い合う場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Did you hear that loud music from upstairs last night? It kept me awake.",
+      "audio_text": "Did you hear that loud music from upstairs last night? It kept me awake."
+    },
+    {
+      "speaker": "B",
+      "text": "Yeah, it was super annoying. I could barely get to sleep."
+    },
+    {
+      "speaker": "A",
+      "text": "I'm thinking about going up there and having a word with them if it happens again.",
+      "audio_text": "I am thinking about going up there and having a word with them if it happens again."
+    },
+    {
+      "speaker": "B",
+      "text": "You probably should. It's not the first time they've thrown a party on a weekday."
+    },
+    {
+      "speaker": "A",
+      "text": "Exactly. We all have to wake up early for work. It's just a lack of basic respect.",
+      "audio_text": "Exactly. We all have to wake up early for work. It is just a lack of basic respect."
+    },
+    {
+      "speaker": "B",
+      "text": "Do you want me to come with you if you go talk to them?"
+    },
+    {
+      "speaker": "A",
+      "text": "That would be great. I don't want to start a fight, just to ask them to keep it down.",
+      "audio_text": "That would be great. I do not want to start a fight, just to ask them to keep it down."
+    },
+    {
+      "speaker": "B",
+      "text": "Sounds like a plan. Let's hope they keep it quiet tonight."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "kept me awake",
+      "meaning": "私を寝かせてくれなかった、目を覚まさせた"
+    },
+    {
+      "phrase": "have a word with",
+      "meaning": "（苦情や忠告などを言うために）ちょっと話をする"
+    },
+    {
+      "phrase": "throw a party",
+      "meaning": "パーティーを開く"
+    },
+    {
+      "phrase": "keep it down",
+      "meaning": "（声や音を）静かにする、抑える"
+    }
+  ]
+}

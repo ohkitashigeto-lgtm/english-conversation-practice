@@ -1,0 +1,61 @@
+{
+  "id": 14,
+  "title": "レンタカーの貸し出し窓口",
+  "situation": "レンタカーのカウンターで、予約の確認、運転免許証の提示、保険や返却時のルールについて話す場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Welcome to Fast Drive Rentals. Do you have a reservation with us?",
+      "audio_text": "Welcome to Fast Drive Rentals. Do you have a reservation with us?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, I do. It should be under the name Sarah Williams."
+    },
+    {
+      "speaker": "A",
+      "text": "I see it right here. You booked a compact car for four days. May I see your driver's license and a credit card?",
+      "audio_text": "I see it right here. You booked a compact car for four days. May I see your driver's license and a credit card?"
+    },
+    {
+      "speaker": "B",
+      "text": "Here they are. I'd also like to add another driver if possible."
+    },
+    {
+      "speaker": "A",
+      "text": "We can certainly add an additional driver for a small daily fee. Would you also like to upgrade to full coverage insurance?",
+      "audio_text": "We can certainly add an additional driver for a small daily fee. Would you also like to upgrade to full coverage insurance?"
+    },
+    {
+      "speaker": "B",
+      "text": "I think my credit card covers insurance, so I'll pass on that."
+    },
+    {
+      "speaker": "A",
+      "text": "No problem. Please remember to fill up the tank before you return the car on Sunday. Here are your keys.",
+      "audio_text": "No problem. Please remember to fill up the tank before you return the car on Sunday. Here are your keys."
+    },
+    {
+      "speaker": "B",
+      "text": "Understood. Thank you very much."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "under the name",
+      "meaning": "〜という名前で（予約や登録がある）"
+    },
+    {
+      "phrase": "driver's license",
+      "meaning": "運転免許証"
+    },
+    {
+      "phrase": "full coverage insurance",
+      "meaning": "完全補償の保険、フルカバー保険"
+    },
+    {
+      "phrase": "fill up the tank",
+      "meaning": "ガソリンを満タンにする"
+    }
+  ]
+}

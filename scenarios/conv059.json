@@ -1,0 +1,61 @@
+{
+  "id": 59,
+  "title": "社内セキュリティ研修の受講",
+  "situation": "全社員必須のソーシャルエンジニアリング研修（セキュリティトレーニング）の締め切りについて話す場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "When is the deadline for the mandatory social engineering awareness training?",
+      "audio_text": "When is the deadline for the mandatory social engineering awareness training?"
+    },
+    {
+      "speaker": "B",
+      "text": "I believe it is due by the end of the month. Have you taken it yet?"
+    },
+    {
+      "speaker": "A",
+      "text": "Not yet. I keep putting it off because I have a heavy workload this week.",
+      "audio_text": "Not yet. I keep putting it off because I have a heavy workload this week."
+    },
+    {
+      "speaker": "B",
+      "text": "It actually does not take that long. It only took me about thirty minutes to complete."
+    },
+    {
+      "speaker": "A",
+      "text": "Oh, that is not too bad. I will try to squeeze it in tomorrow morning.",
+      "audio_text": "Oh, that is not too bad. I will try to squeeze it in tomorrow morning."
+    },
+    {
+      "speaker": "B",
+      "text": "Just a heads up, the quiz at the end is a bit tricky this year."
+    },
+    {
+      "speaker": "A",
+      "text": "Thanks for the warning. I will make sure to pay close attention to the video modules.",
+      "audio_text": "Thanks for the warning. I will make sure to pay close attention to the video modules."
+    },
+    {
+      "speaker": "B",
+      "text": "Good luck! Let me know if you want to grab coffee after you finish."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "put off",
+      "meaning": "後回しにする、延期する"
+    },
+    {
+      "phrase": "heavy workload",
+      "meaning": "過重な業務、仕事量が多いこと"
+    },
+    {
+      "phrase": "squeeze it in",
+      "meaning": "（忙しいスケジュールの中に）なんとか時間をひねり出す、押し込む"
+    },
+    {
+      "phrase": "pay close attention to",
+      "meaning": "〜に細心の注意を払う"
+    }
+  ]
+}

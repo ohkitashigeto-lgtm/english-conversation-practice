@@ -1,0 +1,61 @@
+{
+  "id": 66,
+  "title": "インシデントの事後報告書作成",
+  "situation": "前日に発生したマルウェア感染インシデントについて、根本原因の特定と事後報告書の作成を分担する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "We need to write the post-mortem report for yesterday's malware outbreak.",
+      "audio_text": "We need to write the post mortem report for yesterday's malware outbreak."
+    },
+    {
+      "speaker": "B",
+      "text": "Right. Do we know the root cause of the initial infection yet?"
+    },
+    {
+      "speaker": "A",
+      "text": "It looks like an employee downloaded a compromised attachment from a spear-phishing email.",
+      "audio_text": "It looks like an employee downloaded a compromised attachment from a spear phishing email."
+    },
+    {
+      "speaker": "B",
+      "text": "We really need to step up our security awareness training."
+    },
+    {
+      "speaker": "A",
+      "text": "I couldn't agree more. Let's document all the lessons learned in the report.",
+      "audio_text": "I could not agree more. Let us document all the lessons learned in the report."
+    },
+    {
+      "speaker": "B",
+      "text": "I will draft the timeline of events while you write the executive summary."
+    },
+    {
+      "speaker": "A",
+      "text": "Perfect. We have to submit this to the board by the end of the week.",
+      "audio_text": "Perfect. We have to submit this to the board by the end of the week."
+    },
+    {
+      "speaker": "B",
+      "text": "Let's get to work then. I will share the draft with you shortly."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "post-mortem report",
+      "meaning": "事後報告書、ポストモーテム"
+    },
+    {
+      "phrase": "root cause",
+      "meaning": "根本原因"
+    },
+    {
+      "phrase": "step up",
+      "meaning": "〜を強化する、段階を上げる"
+    },
+    {
+      "phrase": "lessons learned",
+      "meaning": "教訓、学んだこと"
+    }
+  ]
+}

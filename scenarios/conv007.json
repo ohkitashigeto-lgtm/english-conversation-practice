@@ -1,0 +1,61 @@
+{
+  "id": 7,
+  "title": "道案内を求める",
+  "situation": "街中で道に迷った旅行者が、通りすがりの人に目的地の駅までの行き方を尋ねる場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Excuse me, are you lost? You look a bit confused.",
+      "audio_text": "Excuse me, are you lost? You look a bit confused."
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, actually. I'm trying to find the central train station. Am I headed in the right direction?"
+    },
+    {
+      "speaker": "A",
+      "text": "You're close, but it's the other way. You need to turn around and walk straight down this street for two blocks.",
+      "audio_text": "You are close, but it is the other way. You need to turn around and walk straight down this street for two blocks."
+    },
+    {
+      "speaker": "B",
+      "text": "Okay, two blocks down this street. And then?"
+    },
+    {
+      "speaker": "A",
+      "text": "Once you hit the main intersection, take a left. You can't miss it. It's a huge brick building.",
+      "audio_text": "Once you hit the main intersection, take a left. You cannot miss it. It is a huge brick building."
+    },
+    {
+      "speaker": "B",
+      "text": "Take a left at the intersection. Got it. About how long of a walk is it?"
+    },
+    {
+      "speaker": "A",
+      "text": "It should only take you about ten minutes on foot. Just bear in mind that the main entrance is undergoing renovations.",
+      "audio_text": "It should only take you about ten minutes on foot. Just bear in mind that the main entrance is undergoing renovations."
+    },
+    {
+      "speaker": "B",
+      "text": "Thanks for the heads up! I really appreciate the help."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "headed in the right direction",
+      "meaning": "正しい方向に向かっている"
+    },
+    {
+      "phrase": "take a left",
+      "meaning": "左に曲がる"
+    },
+    {
+      "phrase": "bear in mind",
+      "meaning": "心に留める、覚えておく"
+    },
+    {
+      "phrase": "thanks for the heads up",
+      "meaning": "事前情報を（教えてくれて）ありがとう、注意してくれてありがとう"
+    }
+  ]
+}

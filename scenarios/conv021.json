@@ -1,0 +1,65 @@
+{
+  "id": 21,
+  "title": "週末の予定と映画鑑賞",
+  "situation": "週末の夜に、ルームメイトと一緒にピザを頼んで映画を見ようと計画する場面。",
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Have you got any plans for the weekend? I'm thinking of having a movie night.",
+      "audio_text": "Have you got any plans for the weekend? I am thinking of having a movie night."
+    },
+    {
+      "speaker": "B",
+      "text": "I don't have anything planned. A movie night sounds great."
+    },
+    {
+      "speaker": "A",
+      "text": "Awesome. We can order a pizza and binge-watch that new sci-fi series.",
+      "audio_text": "Awesome. We can order a pizza and binge watch that new sci fi series."
+    },
+    {
+      "speaker": "B",
+      "text": "I'm down for that. Which place should we order the pizza from?"
+    },
+    {
+      "speaker": "A",
+      "text": "Let's stick with our usual spot. Their pepperoni is the best in town.",
+      "audio_text": "Let us stick with our usual spot. Their pepperoni is the best in town."
+    },
+    {
+      "speaker": "B",
+      "text": "Good call. Do we have any snacks left in the pantry, or should I buy some?"
+    },
+    {
+      "speaker": "A",
+      "text": "We are running low on chips. Could you pick up a bag on your way home tomorrow?",
+      "audio_text": "We are running low on chips. Could you pick up a bag on your way home tomorrow?"
+    },
+    {
+      "speaker": "B",
+      "text": "No problem. I'll grab some popcorn too."
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "got any plans",
+      "meaning": "何か予定はある？"
+    },
+    {
+      "phrase": "binge-watch",
+      "meaning": "（ドラマなどを）イッキ見する"
+    },
+    {
+      "phrase": "stick with",
+      "meaning": "（他のものに変えず）〜のままでいく、〜にしておく"
+    },
+    {
+      "phrase": "running low on",
+      "meaning": "〜の残りが少なくなっている"
+    },
+    {
+      "phrase": "on your way home",
+      "meaning": "家に帰る途中で"
+    }
+  ]
+}
